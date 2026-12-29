@@ -2,7 +2,7 @@
 
 - [x] T001 Sync script, frozen fixture, generated data and their tests
 - [x] T002 Data modules, helpers, routes, filter and read-key parameter (after T001)
-- [ ] T003 BlogRow tweak and the Backend Blogs page (after T002)
+- [x] T003 BlogRow tweak and the Backend Blogs page (after T002)
 - [ ] T004 Sidebar, rail icon, App route and palette wiring (after T003)
 
 Shared contract (T001 defines it, later tasks read the generated files): `content/backend-blogs/posts.json` is an array of `{id, title, url, company, section, topic?}`; `content/backend-blogs/summary.json` is `{total, source: {repo, ref}, syncedAt, sections: [{id, label, count}]}`. Section ids are slugs of the README `##` heading. Route builder name: `backendBlogsUrl(section?: string)`. Read key: `fp:backend-blogs:read`.
