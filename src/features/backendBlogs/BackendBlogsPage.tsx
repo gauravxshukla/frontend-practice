@@ -77,7 +77,7 @@ function SectionPosts({ section }: { section: string }) {
         <p className="muted">No posts match.</p>
       ) : (
         groups.map((g) => (
-          <section key={g.label} className="blog-month" aria-label={g.label || label}>
+          <div key={g.label} className="blog-month">
             {g.label && <h2 className="blog-month-title">{g.label}</h2>}
             <ul className="question-list">
               {g.posts.map((post) => (
@@ -86,7 +86,7 @@ function SectionPosts({ section }: { section: string }) {
                 </li>
               ))}
             </ul>
-          </section>
+          </div>
         ))
       )}
       <p className="muted">
@@ -94,7 +94,7 @@ function SectionPosts({ section }: { section: string }) {
         <a href={`https://github.com/${repo}`} target="_blank" rel="noopener noreferrer">
           {repo}
         </a>{' '}
-        (MIT), synced {backendBlogsSummary.syncedAt.slice(0, 10)}
+        (MIT), synced {backendBlogsSummary.syncedAt}
       </p>
     </div>
   );

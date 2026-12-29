@@ -31,6 +31,13 @@ describe('parentheses in URLs', () => {
   });
 });
 
+describe('stored URL', () => {
+  it('keeps the README link as written but dedupes on the normalized form', () => {
+    const { posts } = parse('* [A](https://x.com/doc/#sec)', '* [B](https://X.com/doc?utm_source=a)');
+    expect(posts.map((p) => p.url)).toEqual(['https://x.com/doc/#sec']);
+  });
+});
+
 describe('golden README', () => {
   const { posts, sections, skipped } = parseReadme(fixture);
 

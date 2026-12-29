@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 export const REPO = 'binhnguyennus/awesome-scalability';
 export const README_REF = 'c9ca9f248d4dbbde63a8460188f6324f00f34ddd';
 export const REF = process.env.BACKEND_BLOGS_REF || README_REF;
+if (!/^[\w./-]+$/.test(REF)) throw new Error(`Invalid BACKEND_BLOGS_REF: ${REF}`);
 
 const SKIPPED_SECTIONS = new Set(['content', 'a-piece-of-cake']);
 const BULLET = /^([ \t]*)[*-][ \t]+(.*)$/;
@@ -18,7 +19,7 @@ export const slugify = (label) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
-/** Lowercases the host and drops the fragment, utm_* params and a trailing slash; null when not http(s). */
+/** Dedupe key only: lowercases the host and drops the fragment, utm_* params and a trailing slash; null when not http(s). */
 export function normalizeUrl(url) {
   let u;
   try {
@@ -57,14 +58,14 @@ export function parseReadme(md) {
     const bullet = current && line.match(BULLET);
     if (!bullet) continue;
     const link = bullet[2].match(LINK);
-    const url = link && normalizeUrl(link[2]);
-    if (!url) {
+    const key = link && normalizeUrl(link[2]);
+    if (!key) {
       skipped.push(line.trim());
       // A linkless top-level bullet ends the current topic.
       if (indentWidth(bullet[1]) === 0) current.items.push({ top: true, reset: true });
       continue;
     }
-    current.items.push({ top: indentWidth(bullet[1]) === 0, title: link[1].trim(), url });
+    current.items.push({ top: indentWidth(bullet[1]) === 0, title: link[1].trim(), key, url: link[2] });
   }
 
   const seen = new Set();
@@ -79,10 +80,10 @@ export function parseReadme(md) {
         return;
       }
       if (item.top) topic = items[i + 1] && !items[i + 1].top ? item.title : undefined;
-      if (seen.has(item.url)) return;
-      seen.add(item.url);
+      if (seen.has(item.key)) return;
+      seen.add(item.key);
       const post = {
-        id: createHash('sha1').update(item.url).digest('hex').slice(0, 10),
+        id: createHash('sha1').update(item.key).digest('hex').slice(0, 10),
         title: item.title,
         url: item.url,
         company: companyOf(item.title),

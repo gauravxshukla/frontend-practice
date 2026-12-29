@@ -23,7 +23,7 @@
   {
     "id": "34c306eb20",
     "title": "On Efficiency, Reliability, Scaling - James Hamilton, VP at AWS",
-    "url": "http://mvdirona.com/jrh/work",
+    "url": "http://mvdirona.com/jrh/work/",
     "company": "AWS",
     "section": "principle"
   },
@@ -44,7 +44,7 @@
   {
     "id": "f11f504306",
     "title": "The Twelve-Factor App",
-    "url": "https://12factor.net",
+    "url": "https://12factor.net/",
     "company": "",
     "section": "principle"
   },
@@ -72,7 +72,7 @@
   {
     "id": "42c8eac865",
     "title": "CAP Theorem and Trade-offs",
-    "url": "http://robertgreiner.com/2014/08/cap-theorem-revisited",
+    "url": "http://robertgreiner.com/2014/08/cap-theorem-revisited/",
     "company": "",
     "section": "principle"
   },
@@ -86,28 +86,28 @@
   {
     "id": "9340772cc0",
     "title": "Stateless vs Stateful Scalability",
-    "url": "http://ithare.com/scaling-stateful-objects",
+    "url": "http://ithare.com/scaling-stateful-objects/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "20989dee41",
     "title": "Scale Up vs Scale Out: Hidden Costs",
-    "url": "https://blog.codinghorror.com/scaling-up-vs-scaling-out-hidden-costs",
+    "url": "https://blog.codinghorror.com/scaling-up-vs-scaling-out-hidden-costs/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "dd38189168",
     "title": "ACID and BASE",
-    "url": "https://neo4j.com/blog/acid-vs-base-consistency-models-explained",
+    "url": "https://neo4j.com/blog/acid-vs-base-consistency-models-explained/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "bcfcde50f6",
     "title": "Blocking/Non-Blocking and Sync/Async",
-    "url": "https://blogs.msdn.microsoft.com/csliu/2009/08/27/io-concept-blockingnon-blocking-vs-syncasync",
+    "url": "https://blogs.msdn.microsoft.com/csliu/2009/08/27/io-concept-blockingnon-blocking-vs-syncasync/",
     "company": "",
     "section": "principle"
   },
@@ -142,7 +142,7 @@
   {
     "id": "bac8c2a9ff",
     "title": "SQL vs NoSQL",
-    "url": "https://www.upwork.com/hiring/data/sql-vs-nosql-databases-whats-the-difference",
+    "url": "https://www.upwork.com/hiring/data/sql-vs-nosql-databases-whats-the-difference/",
     "company": "",
     "section": "principle"
   },
@@ -205,14 +205,14 @@
   {
     "id": "0f5f746628",
     "title": "Cache is King",
-    "url": "https://www.stevesouders.com/blog/2012/10/11/cache-is-king",
+    "url": "https://www.stevesouders.com/blog/2012/10/11/cache-is-king/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "d5aebcf8d7",
     "title": "Anti-Caching",
-    "url": "https://www.the-paper-trail.org/post/2014-06-06-paper-notes-anti-caching",
+    "url": "https://www.the-paper-trail.org/post/2014-06-06-paper-notes-anti-caching/",
     "company": "",
     "section": "principle"
   },
@@ -226,7 +226,7 @@
   {
     "id": "06ec18d1b3",
     "title": "Latency Numbers Every Programmer Should Know",
-    "url": "http://norvig.com/21-days.html",
+    "url": "http://norvig.com/21-days.html#answers",
     "company": "",
     "section": "principle"
   },
@@ -303,21 +303,21 @@
   {
     "id": "0b14a178a3",
     "title": "Why Over-Reusing is Bad",
-    "url": "http://tech.transferwise.com/why-over-reusing-is-bad",
+    "url": "http://tech.transferwise.com/why-over-reusing-is-bad/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "ad89a139e6",
     "title": "Performance is a Feature",
-    "url": "https://blog.codinghorror.com/performance-is-a-feature",
+    "url": "https://blog.codinghorror.com/performance-is-a-feature/",
     "company": "",
     "section": "principle"
   },
   {
     "id": "32846673cb",
     "title": "Make Performance Part of Your Workflow",
-    "url": "https://codeascraft.com/2014/12/11/make-performance-part-of-your-workflow",
+    "url": "https://codeascraft.com/2014/12/11/make-performance-part-of-your-workflow/",
     "company": "",
     "section": "principle"
   },
@@ -359,7 +359,7 @@
   {
     "id": "4dd3ac718f",
     "title": "Building Fast and Resilient Web Applications - Ilya Grigorik",
-    "url": "https://www.igvita.com/2016/05/20/building-fast-and-resilient-web-applications",
+    "url": "https://www.igvita.com/2016/05/20/building-fast-and-resilient-web-applications/",
     "company": "",
     "section": "principle"
   },
@@ -408,7 +408,7 @@
   {
     "id": "2be035876e",
     "title": "Microservices and Orchestration",
-    "url": "https://martinfowler.com/microservices",
+    "url": "https://martinfowler.com/microservices/",
     "company": "",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -416,7 +416,7 @@
   {
     "id": "c50ac41f06",
     "title": "Domain-Oriented Microservice Architecture at Uber",
-    "url": "https://eng.uber.com/microservice-architecture",
+    "url": "https://eng.uber.com/microservice-architecture/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -456,7 +456,7 @@
   {
     "id": "4d8f66dae7",
     "title": "Dockerizing MySQL at Uber",
-    "url": "https://eng.uber.com/dockerizing-mysql",
+    "url": "https://eng.uber.com/dockerizing-mysql/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -464,7 +464,7 @@
   {
     "id": "f2b1a34f44",
     "title": "Testing of Microservices at Spotify",
-    "url": "https://labs.spotify.com/2018/01/11/testing-of-microservices",
+    "url": "https://labs.spotify.com/2018/01/11/testing-of-microservices/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -496,7 +496,7 @@
   {
     "id": "dac6c8f0d9",
     "title": "Cross-Cluster Traffic Mirroring with Istio at Trivago",
-    "url": "https://tech.trivago.com/2020/06/10/cross-cluster-traffic-mirroring-with-istio",
+    "url": "https://tech.trivago.com/2020/06/10/cross-cluster-traffic-mirroring-with-istio/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -520,7 +520,7 @@
   {
     "id": "0ae8ef8258",
     "title": "PowerfulSeal: Testing Tool for Kubernetes Clusters at Bloomberg",
-    "url": "https://www.techatbloomberg.com/blog/powerfulseal-testing-tool-kubernetes-clusters",
+    "url": "https://www.techatbloomberg.com/blog/powerfulseal-testing-tool-kubernetes-clusters/",
     "company": "Bloomberg",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -552,7 +552,7 @@
   {
     "id": "dae1ee2ab3",
     "title": "From bare-metal to Kubernetes at Betabrand",
-    "url": "https://boxunix.com/post/bare_metal_to_kube",
+    "url": "https://boxunix.com/post/bare_metal_to_kube/",
     "company": "Betabrand",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -592,7 +592,7 @@
   {
     "id": "219c4f6b97",
     "title": "Payment Transaction Management in Microservices at Mercari",
-    "url": "https://engineering.mercari.com/en/blog/entry/20210831-2019-06-07-155849",
+    "url": "https://engineering.mercari.com/en/blog/entry/20210831-2019-06-07-155849/",
     "company": "Mercari",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -608,7 +608,7 @@
   {
     "id": "adb7b3d56a",
     "title": "GRIT: Protocol for Distributed Transactions across Microservices at eBay",
-    "url": "https://tech.ebayinc.com/engineering/grit-a-protocol-for-distributed-transactions-across-microservices",
+    "url": "https://tech.ebayinc.com/engineering/grit-a-protocol-for-distributed-transactions-across-microservices/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -624,7 +624,7 @@
   {
     "id": "57e8fcb1d2",
     "title": "CRISP: Critical Path Analysis for Microservice Architectures at Uber",
-    "url": "https://eng.uber.com/crisp-critical-path-analysis-for-microservice-architectures",
+    "url": "https://eng.uber.com/crisp-critical-path-analysis-for-microservice-architectures/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Microservices and Orchestration"
@@ -656,7 +656,7 @@
   {
     "id": "c2a640fbe8",
     "title": "Memsniff: Robust Memcache Traffic Analyzer at Box",
-    "url": "https://blog.box.com/blog/introducing-memsniff-robust-memcache-traffic-analyzer",
+    "url": "https://blog.box.com/blog/introducing-memsniff-robust-memcache-traffic-analyzer/",
     "company": "Box",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -664,7 +664,7 @@
   {
     "id": "ad1821a806",
     "title": "Caching with Consistent Hashing and Cache Smearing at Etsy",
-    "url": "https://codeascraft.com/2017/11/30/how-etsy-caches",
+    "url": "https://codeascraft.com/2017/11/30/how-etsy-caches/",
     "company": "Etsy",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -672,7 +672,7 @@
   {
     "id": "688d33b318",
     "title": "Analysis of Photo Caching at Facebook",
-    "url": "https://code.facebook.com/posts/220956754772273/an-analysis-of-facebook-photo-caching",
+    "url": "https://code.facebook.com/posts/220956754772273/an-analysis-of-facebook-photo-caching/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -680,7 +680,7 @@
   {
     "id": "27ed92f0fa",
     "title": "Cache Efficiency Exercise at Facebook",
-    "url": "https://code.facebook.com/posts/964122680272229/web-performance-cache-efficiency-exercise",
+    "url": "https://code.facebook.com/posts/964122680272229/web-performance-cache-efficiency-exercise/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -688,7 +688,7 @@
   {
     "id": "3a0e37ffa5",
     "title": "tCache: Scalable Data-aware Java Caching at Trivago",
-    "url": "http://tech.trivago.com/2015/10/15/tcache",
+    "url": "http://tech.trivago.com/2015/10/15/tcache/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -704,7 +704,7 @@
   {
     "id": "88a278eddc",
     "title": "Reduce Memcached Memory Usage by 50% at Trivago",
-    "url": "http://tech.trivago.com/2017/12/19/how-trivago-reduced-memcached-memory-usage-by-50",
+    "url": "http://tech.trivago.com/2017/12/19/how-trivago-reduced-memcached-memory-usage-by-50/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -792,7 +792,7 @@
   {
     "id": "752fa7a46e",
     "title": "Moving persistent data out of Redis at Github",
-    "url": "https://githubengineering.com/moving-persistent-data-out-of-redis",
+    "url": "https://githubengineering.com/moving-persistent-data-out-of-redis/",
     "company": "Github",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -808,7 +808,7 @@
   {
     "id": "08f37ffb13",
     "title": "Redis at Trivago",
-    "url": "http://tech.trivago.com/2017/01/25/learn-redis-the-hard-way-in-production",
+    "url": "http://tech.trivago.com/2017/01/25/learn-redis-the-hard-way-in-production/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -856,7 +856,7 @@
   {
     "id": "230b8cbe21",
     "title": "Prefetch Caching of Items at eBay",
-    "url": "https://tech.ebayinc.com/engineering/prefetch-caching-of-ebay-items",
+    "url": "https://tech.ebayinc.com/engineering/prefetch-caching-of-ebay-items/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -880,7 +880,7 @@
   {
     "id": "f965468e4b",
     "title": "Standardize and Improve Microservices Caching at DoorDash",
-    "url": "https://doordash.engineering/2023/10/19/how-doordash-standardized-and-improved-microservices-caching",
+    "url": "https://doordash.engineering/2023/10/19/how-doordash-standardized-and-improved-microservices-caching/",
     "company": "DoorDash",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -944,7 +944,7 @@
   {
     "id": "2f4d10ebd3",
     "title": "CDN Services at Spotify",
-    "url": "https://labs.spotify.com/2020/02/24/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience",
+    "url": "https://labs.spotify.com/2020/02/24/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "Distributed Caching"
@@ -960,7 +960,7 @@
   {
     "id": "6de0885c71",
     "title": "Chubby: Lock Service for Loosely Coupled Distributed Systems at Google",
-    "url": "https://blog.acolyer.org/2015/02/13/the-chubby-lock-service-for-loosely-coupled-distributed-systems",
+    "url": "https://blog.acolyer.org/2015/02/13/the-chubby-lock-service-for-loosely-coupled-distributed-systems/",
     "company": "Google",
     "section": "scalability",
     "topic": "Distributed Locking"
@@ -992,7 +992,7 @@
   {
     "id": "b0c075664c",
     "title": "Eliminating Duplicate Queries using Distributed Locking at Chartio",
-    "url": "https://chartio.com/blog/eliminating-duplicate-queries-using-distributed-locking",
+    "url": "https://chartio.com/blog/eliminating-duplicate-queries-using-distributed-locking/",
     "company": "Chartio",
     "section": "scalability",
     "topic": "Distributed Locking"
@@ -1040,7 +1040,7 @@
   {
     "id": "a67e22c74a",
     "title": "XCMetrics: All-in-One Tool for Tracking Xcode Build Metrics at Spotify",
-    "url": "https://engineering.atspotify.com/2021/01/20/introducing-xcmetrics-our-all-in-one-tool-for-tracking-xcode-build-metrics",
+    "url": "https://engineering.atspotify.com/2021/01/20/introducing-xcmetrics-our-all-in-one-tool-for-tracking-xcode-build-metrics/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "Distributed Tracking, Tracing, and Measuring"
@@ -1080,7 +1080,7 @@
   {
     "id": "40c4cccd9c",
     "title": "Distributed Tracing at Uber",
-    "url": "https://eng.uber.com/distributed-tracing",
+    "url": "https://eng.uber.com/distributed-tracing/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Tracking, Tracing, and Measuring"
@@ -1088,7 +1088,7 @@
   {
     "id": "699fc0c7a6",
     "title": "JVM Profiler: Tracing Distributed JVM Applications at Uber",
-    "url": "https://eng.uber.com/jvm-profiler",
+    "url": "https://eng.uber.com/jvm-profiler/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Tracking, Tracing, and Measuring"
@@ -1104,7 +1104,7 @@
   {
     "id": "7fd8932862",
     "title": "Tracing Distributed Systems at Showmax",
-    "url": "https://tech.showmax.com/2016/10/tracing-distributed-systems-at-showmax",
+    "url": "https://tech.showmax.com/2016/10/tracing-distributed-systems-at-showmax/",
     "company": "Showmax",
     "section": "scalability",
     "topic": "Distributed Tracking, Tracing, and Measuring"
@@ -1120,7 +1120,7 @@
   {
     "id": "d3e8e4f31f",
     "title": "StatsD at Etsy",
-    "url": "https://codeascraft.com/2011/02/15/measure-anything-measure-everything",
+    "url": "https://codeascraft.com/2011/02/15/measure-anything-measure-everything/",
     "company": "Etsy",
     "section": "scalability",
     "topic": "Distributed Tracking, Tracing, and Measuring"
@@ -1136,7 +1136,7 @@
   {
     "id": "f1abf2414f",
     "title": "Distributed Task Scheduling (3 parts) at PagerDuty",
-    "url": "https://www.pagerduty.com/eng/distributed-task-scheduling-3",
+    "url": "https://www.pagerduty.com/eng/distributed-task-scheduling-3/",
     "company": "PagerDuty",
     "section": "scalability",
     "topic": "Distributed Scheduling"
@@ -1144,7 +1144,7 @@
   {
     "id": "3e2bba56c9",
     "title": "Building Cron at Google",
-    "url": "https://landing.google.com/sre/sre-book/chapters/distributed-periodic-scheduling",
+    "url": "https://landing.google.com/sre/sre-book/chapters/distributed-periodic-scheduling/",
     "company": "Google",
     "section": "scalability",
     "topic": "Distributed Scheduling"
@@ -1176,7 +1176,7 @@
   {
     "id": "d5af6ccbf1",
     "title": "Peloton: Unified Resource Scheduler for Diverse Cluster Workloads at Uber",
-    "url": "https://eng.uber.com/peloton",
+    "url": "https://eng.uber.com/peloton/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Scheduling"
@@ -1192,7 +1192,7 @@
   {
     "id": "aa86abce02",
     "title": "Airflow - Workflow Orchestration",
-    "url": "https://airflow.apache.org",
+    "url": "https://airflow.apache.org/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Scheduling"
@@ -1240,7 +1240,7 @@
   {
     "id": "3c1c6b0b25",
     "title": "Airflow at Drivy",
-    "url": "https://drivy.engineering/airflow-architecture",
+    "url": "https://drivy.engineering/airflow-architecture/",
     "company": "Drivy",
     "section": "scalability",
     "topic": "Distributed Scheduling"
@@ -1296,7 +1296,7 @@
   {
     "id": "f1de9ba35c",
     "title": "Unicorn: Remediation System at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/unicorn-rheos-remediation-center",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/unicorn-rheos-remediation-center/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Monitoring and Alerting"
@@ -1304,7 +1304,7 @@
   {
     "id": "24fac34f86",
     "title": "M3: Metrics and Monitoring Platform at Uber",
-    "url": "https://eng.uber.com/optimizing-m3",
+    "url": "https://eng.uber.com/optimizing-m3/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Monitoring and Alerting"
@@ -1384,7 +1384,7 @@
   {
     "id": "0e941b26cb",
     "title": "Alerting Ecosystem at Uber",
-    "url": "https://eng.uber.com/observability-at-scale",
+    "url": "https://eng.uber.com/observability-at-scale/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Monitoring and Alerting"
@@ -1408,7 +1408,7 @@
   {
     "id": "140b44d8d8",
     "title": "Job-based Forecasting Workflow for Observability Anomaly Detection at Uber",
-    "url": "https://eng.uber.com/observability-anomaly-detection",
+    "url": "https://eng.uber.com/observability-anomaly-detection/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Monitoring and Alerting"
@@ -1416,7 +1416,7 @@
   {
     "id": "bdf7476b56",
     "title": "Monitoring and Alert System using Graphite and Cabot at HackerEarth",
-    "url": "http://engineering.hackerearth.com/2017/03/21/monitoring-and-alert-system-using-graphite-and-cabot",
+    "url": "http://engineering.hackerearth.com/2017/03/21/monitoring-and-alert-system-using-graphite-and-cabot/",
     "company": "HackerEarth",
     "section": "scalability",
     "topic": "Distributed Monitoring and Alerting"
@@ -1504,7 +1504,7 @@
   {
     "id": "1a0cd51cff",
     "title": "Scalable IAM Architecture to Secure Access to 100 AWS Accounts at Segment",
-    "url": "https://segment.com/blog/secure-access-to-100-aws-accounts",
+    "url": "https://segment.com/blog/secure-access-to-100-aws-accounts/",
     "company": "Segment",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1512,7 +1512,7 @@
   {
     "id": "41ec13da13",
     "title": "OAuth Audit Toolbox at Indeed",
-    "url": "http://engineering.indeedblog.com/blog/2018/04/oaudit-toolbox",
+    "url": "http://engineering.indeedblog.com/blog/2018/04/oaudit-toolbox/",
     "company": "Indeed",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1552,7 +1552,7 @@
   {
     "id": "c6ac500c4e",
     "title": "Unprivileged Container Builds at Kinvolk",
-    "url": "https://kinvolk.io/blog/2018/04/towards-unprivileged-container-builds",
+    "url": "https://kinvolk.io/blog/2018/04/towards-unprivileged-container-builds/",
     "company": "Kinvolk",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1576,7 +1576,7 @@
   {
     "id": "5fcb63664e",
     "title": "Scalable User Privacy at Spotify",
-    "url": "https://labs.spotify.com/2018/09/18/scalable-user-privacy",
+    "url": "https://labs.spotify.com/2018/09/18/scalable-user-privacy/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1584,7 +1584,7 @@
   {
     "id": "05b9250754",
     "title": "AVA: Audit Web Applications at Indeed",
-    "url": "https://engineering.indeedblog.com/blog/2018/09/application-scanning",
+    "url": "https://engineering.indeedblog.com/blog/2018/09/application-scanning/",
     "company": "Indeed",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1608,7 +1608,7 @@
   {
     "id": "913a3a91ec",
     "title": "Scalability and Authentication at Twitch",
-    "url": "https://blog.twitch.tv/en/2019/03/15/how-twitch-addresses-scalability-and-authentication",
+    "url": "https://blog.twitch.tv/en/2019/03/15/how-twitch-addresses-scalability-and-authentication/",
     "company": "Twitch",
     "section": "scalability",
     "topic": "Distributed Security"
@@ -1688,7 +1688,7 @@
   {
     "id": "e429e987f1",
     "title": "EventHorizon: Tool for Watching Events Streaming at Etsy",
-    "url": "https://codeascraft.com/2018/05/29/the-eventhorizon-saga",
+    "url": "https://codeascraft.com/2018/05/29/the-eventhorizon-saga/",
     "company": "Etsy",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1704,7 +1704,7 @@
   {
     "id": "b3975e7106",
     "title": "Cherami: Message Queue System for Transporting Async Tasks at Uber",
-    "url": "https://eng.uber.com/cherami",
+    "url": "https://eng.uber.com/cherami/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1744,7 +1744,7 @@
   {
     "id": "b8c4f6e6c5",
     "title": "Debugging Production with Event Logging at Zillow",
-    "url": "https://www.zillow.com/engineering/debugging-production-event-logging",
+    "url": "https://www.zillow.com/engineering/debugging-production-event-logging/",
     "company": "Zillow",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1776,7 +1776,7 @@
   {
     "id": "853f754173",
     "title": "Delaying Asynchronous Message Processing with RabbitMQ at Indeed",
-    "url": "http://engineering.indeedblog.com/blog/2017/06/delaying-messages",
+    "url": "http://engineering.indeedblog.com/blog/2017/06/delaying-messages/",
     "company": "Indeed",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1808,7 +1808,7 @@
   {
     "id": "cbc65bcb04",
     "title": "Real-time Messaging at Slack",
-    "url": "https://slack.engineering/real-time-messaging",
+    "url": "https://slack.engineering/real-time-messaging/",
     "company": "Slack",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1880,7 +1880,7 @@
   {
     "id": "2fd19e13d7",
     "title": "Event Sourcing (2 parts) at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/event-sourcing-in-action-with-ebays-continuous-delivery-team",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/event-sourcing-in-action-with-ebays-continuous-delivery-team/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1904,7 +1904,7 @@
   {
     "id": "21de455b2d",
     "title": "Pub-Sub Messaging",
-    "url": "https://aws.amazon.com/pub-sub-messaging",
+    "url": "https://aws.amazon.com/pub-sub-messaging/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1920,7 +1920,7 @@
   {
     "id": "3e24ec65d9",
     "title": "Wormhole: Pub-Sub System at Facebook",
-    "url": "https://code.facebook.com/posts/188966771280871/wormhole-pub-sub-system-moving-data-through-space-and-time",
+    "url": "https://code.facebook.com/posts/188966771280871/wormhole-pub-sub-system-moving-data-through-space-and-time/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -1968,7 +1968,7 @@
   {
     "id": "3d6cb94d97",
     "title": "Kafka at Trello",
-    "url": "https://tech.trello.com/why-we-chose-kafka",
+    "url": "https://tech.trello.com/why-we-chose-kafka/",
     "company": "Trello",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -2032,7 +2032,7 @@
   {
     "id": "3b03ded963",
     "title": "Reprocessing and Dead Letter Queues with Kafka at Uber",
-    "url": "https://eng.uber.com/reliable-reprocessing",
+    "url": "https://eng.uber.com/reliable-reprocessing/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -2040,7 +2040,7 @@
   {
     "id": "ca6034883e",
     "title": "Chaperone: Audit Kafka End-to-End at Uber",
-    "url": "https://eng.uber.com/chaperone",
+    "url": "https://eng.uber.com/chaperone/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -2088,7 +2088,7 @@
   {
     "id": "697cdd7bbd",
     "title": "Exactly-once Semantics with Kafka",
-    "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it",
+    "url": "https://www.confluent.io/blog/exactly-once-semantics-are-possible-heres-how-apache-kafka-does-it/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -2104,7 +2104,7 @@
   {
     "id": "35f0864cb3",
     "title": "Deduplication at Segment",
-    "url": "https://segment.com/blog/exactly-once-delivery",
+    "url": "https://segment.com/blog/exactly-once-delivery/",
     "company": "Segment",
     "section": "scalability",
     "topic": "Distributed Messaging, Queuing, and Event Streaming"
@@ -2128,7 +2128,7 @@
   {
     "id": "6839dd4a07",
     "title": "Distributed Logging",
-    "url": "https://blog.codinghorror.com/the-problem-with-logging",
+    "url": "https://blog.codinghorror.com/the-problem-with-logging/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Logging"
@@ -2176,7 +2176,7 @@
   {
     "id": "2e0acfa9da",
     "title": "Collection and Analysis of Daemon Logs at Badoo",
-    "url": "https://badoo.com/techblog/blog/2016/06/06/collection-and-analysis-of-daemon-logs-at-badoo",
+    "url": "https://badoo.com/techblog/blog/2016/06/06/collection-and-analysis-of-daemon-logs-at-badoo/",
     "company": "Badoo",
     "section": "scalability",
     "topic": "Distributed Logging"
@@ -2192,7 +2192,7 @@
   {
     "id": "88316738c3",
     "title": "Centralized Application Logging at eBay",
-    "url": "https://tech.ebayinc.com/engineering/low-latency-and-high-throughput-cal-ingress",
+    "url": "https://tech.ebayinc.com/engineering/low-latency-and-high-throughput-cal-ingress/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Logging"
@@ -2216,7 +2216,7 @@
   {
     "id": "0522d7b1c7",
     "title": "LogDevice: Distributed Data Store for Logs at Facebook",
-    "url": "https://code.facebook.com/posts/357056558062811/logdevice-a-distributed-data-store-for-logs",
+    "url": "https://code.facebook.com/posts/357056558062811/logdevice-a-distributed-data-store-for-logs/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Distributed Logging"
@@ -2288,7 +2288,7 @@
   {
     "id": "39b5862ca3",
     "title": "Improving Search Engine Efficiency by over 25% at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/making-e-commerce-search-faster",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/making-e-commerce-search-faster/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2304,7 +2304,7 @@
   {
     "id": "c2684adaa3",
     "title": "Query Understanding at TripAdvisor",
-    "url": "https://www.tripadvisor.com/engineering/query-understanding-at-tripadvisor",
+    "url": "https://www.tripadvisor.com/engineering/query-understanding-at-tripadvisor/",
     "company": "TripAdvisor",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2328,7 +2328,7 @@
   {
     "id": "56c32a5353",
     "title": "Search Engine at DoorDash",
-    "url": "https://careersatdoordash.com/blog/introducing-doordashs-in-house-search-engine",
+    "url": "https://careersatdoordash.com/blog/introducing-doordashs-in-house-search-engine/",
     "company": "DoorDash",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2360,7 +2360,7 @@
   {
     "id": "3ec3bbb199",
     "title": "Data-Driven Autocorrection System at Canva",
-    "url": "https://product.canva.com/building-a-data-driven-autocorrection-system",
+    "url": "https://product.canva.com/building-a-data-driven-autocorrection-system/",
     "company": "Canva",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2416,7 +2416,7 @@
   {
     "id": "c972a229fc",
     "title": "ELK (Elasticsearch, Logstash, Kibana) Stack",
-    "url": "https://logz.io/blog/15-tech-companies-chose-elk-stack",
+    "url": "https://logz.io/blog/15-tech-companies-chose-elk-stack/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2424,7 +2424,7 @@
   {
     "id": "939d533c7f",
     "title": "Predictions in Real Time with ELK at Uber",
-    "url": "https://eng.uber.com/elk",
+    "url": "https://eng.uber.com/elk/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2432,7 +2432,7 @@
   {
     "id": "de84956c10",
     "title": "Building a scalable ELK stack at Envato",
-    "url": "https://webuild.envato.com/blog/building-a-scalable-elk-stack",
+    "url": "https://webuild.envato.com/blog/building-a-scalable-elk-stack/",
     "company": "Envato",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2448,7 +2448,7 @@
   {
     "id": "bd3d82dc0b",
     "title": "Scaling Elasticsearch Clusters at Uber",
-    "url": "https://www.infoq.com/presentations/uber-elasticsearch-clusters",
+    "url": "https://www.infoq.com/presentations/uber-elasticsearch-clusters?utm_source=presentations_about_Case_Study&utm_medium=link&utm_campaign=Case_Study",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2456,7 +2456,7 @@
   {
     "id": "33be9993e4",
     "title": "Elasticsearch Performance Tuning Practice at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/elasticsearch-performance-tuning-practice-at-ebay",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/elasticsearch-performance-tuning-practice-at-ebay/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2480,7 +2480,7 @@
   {
     "id": "c94fad1402",
     "title": "Log Parsing with Logstash and Google Protocol Buffers at Trivago",
-    "url": "https://tech.trivago.com/2016/01/19/logstash_protobuf_codec",
+    "url": "https://tech.trivago.com/2016/01/19/logstash_protobuf_codec/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2504,7 +2504,7 @@
   {
     "id": "c54b89857a",
     "title": "Sharding out Elasticsearch at Vinted",
-    "url": "http://engineering.vinted.com/2017/06/05/sharding-out-elasticsearch",
+    "url": "http://engineering.vinted.com/2017/06/05/sharding-out-elasticsearch/",
     "company": "Vinted",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2520,7 +2520,7 @@
   {
     "id": "b262e5799e",
     "title": "Vulcanizer: a library for operating Elasticsearch at Github",
-    "url": "https://github.blog/2019-03-05-vulcanizer-a-library-for-operating-elasticsearch",
+    "url": "https://github.blog/2019-03-05-vulcanizer-a-library-for-operating-elasticsearch/",
     "company": "Github",
     "section": "scalability",
     "topic": "Distributed Searching"
@@ -2600,7 +2600,7 @@
   {
     "id": "dc79f6ac29",
     "title": "Scaling HDFS at Uber",
-    "url": "https://eng.uber.com/scaling-hdfs",
+    "url": "https://eng.uber.com/scaling-hdfs/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Distributed Storage"
@@ -2616,7 +2616,7 @@
   {
     "id": "8375e006a4",
     "title": "File System on Amazon S3 at Quantcast",
-    "url": "https://www.quantcast.com/blog/quantcast-file-system-on-amazon-s3",
+    "url": "https://www.quantcast.com/blog/quantcast-file-system-on-amazon-s3/",
     "company": "Quantcast",
     "section": "scalability",
     "topic": "Distributed Storage"
@@ -2624,7 +2624,7 @@
   {
     "id": "56af4dbf95",
     "title": "Image Recovery at Scale Using S3 Versioning at Trivago",
-    "url": "https://tech.trivago.com/2018/09/03/efficient-image-recovery-at-scale-using-amazon-s3-versioning",
+    "url": "https://tech.trivago.com/2018/09/03/efficient-image-recovery-at-scale-using-amazon-s3-versioning/",
     "company": "Trivago",
     "section": "scalability",
     "topic": "Distributed Storage"
@@ -2688,7 +2688,7 @@
   {
     "id": "1f6c5c10f0",
     "title": "MySQL at Uber",
-    "url": "https://www.uber.com/en-SG/blog/mysql-at-uber",
+    "url": "https://www.uber.com/en-SG/blog/mysql-at-uber/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2728,7 +2728,7 @@
   {
     "id": "2e37334402",
     "title": "Building and Deploying MySQL Raft at Meta",
-    "url": "https://engineering.fb.com/2023/05/16/data-infrastructure/mysql-raft-meta",
+    "url": "https://engineering.fb.com/2023/05/16/data-infrastructure/mysql-raft-meta/",
     "company": "Meta",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2744,7 +2744,7 @@
   {
     "id": "be1ff46ed4",
     "title": "Switching from Postgres to MySQL at Uber",
-    "url": "https://www.uber.com/en-NL/blog/postgres-to-mysql-migration",
+    "url": "https://www.uber.com/en-NL/blog/postgres-to-mysql-migration/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2760,7 +2760,7 @@
   {
     "id": "372caa4124",
     "title": "Scaling the Analytics Database (Postgres) at TransferWise",
-    "url": "http://tech.transferwise.com/scaling-our-analytics-database",
+    "url": "http://tech.transferwise.com/scaling-our-analytics-database/",
     "company": "TransferWise",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2792,7 +2792,7 @@
   {
     "id": "e9dba19c5f",
     "title": "Migrating MySQL from 5.6 to 8.0 at Facebook",
-    "url": "https://engineering.fb.com/2021/07/22/data-infrastructure/mysql",
+    "url": "https://engineering.fb.com/2021/07/22/data-infrastructure/mysql/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2824,7 +2824,7 @@
   {
     "id": "1aef1460f5",
     "title": "Mitigating MySQL Replication Lag and Reducing Read Load at Github",
-    "url": "https://githubengineering.com/mitigating-replication-lag-and-reducing-read-load-with-freno",
+    "url": "https://githubengineering.com/mitigating-replication-lag-and-reducing-read-load-with-freno/",
     "company": "Github",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2856,7 +2856,7 @@
   {
     "id": "e0dfb18b39",
     "title": "Herb: Multi-DC Replication Engine for Schemaless Datastore at Uber",
-    "url": "https://eng.uber.com/herb-datacenter-replication",
+    "url": "https://eng.uber.com/herb-datacenter-replication/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2904,7 +2904,7 @@
   {
     "id": "788b85154f",
     "title": "Sharding Layer of Schemaless Datastore at Uber",
-    "url": "https://eng.uber.com/schemaless-rewrite",
+    "url": "https://eng.uber.com/schemaless-rewrite/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2928,7 +2928,7 @@
   {
     "id": "97a850df1f",
     "title": "Sharding Postgres at Figma",
-    "url": "https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale",
+    "url": "https://www.figma.com/blog/how-figmas-databases-team-lived-to-tell-the-scale/",
     "company": "Figma",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2936,7 +2936,7 @@
   {
     "id": "f42fa5999e",
     "title": "Solr: Improving Performance for Batch Indexing at Box",
-    "url": "https://blog.box.com/blog/solr-improving-performance-batch-indexing",
+    "url": "https://blog.box.com/blog/solr-improving-performance-batch-indexing/",
     "company": "Box",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2952,7 +2952,7 @@
   {
     "id": "f5085414bc",
     "title": "Scaling Services with Shard Manager at Facebook",
-    "url": "https://engineering.fb.com/production-engineering/scaling-services-with-shard-manager",
+    "url": "https://engineering.fb.com/production-engineering/scaling-services-with-shard-manager/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2960,7 +2960,7 @@
   {
     "id": "b770e19736",
     "title": "Presto the Distributed SQL Query Engine",
-    "url": "https://research.fb.com/wp-content/uploads/2019/03/Presto-SQL-on-Everything.pdf",
+    "url": "https://research.fb.com/wp-content/uploads/2019/03/Presto-SQL-on-Everything.pdf?",
     "company": "",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -2992,7 +2992,7 @@
   {
     "id": "3109853d29",
     "title": "Engineering Data Analytics with Presto and Apache Parquet at Uber",
-    "url": "https://eng.uber.com/presto",
+    "url": "https://eng.uber.com/presto/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -3016,7 +3016,7 @@
   {
     "id": "1d73822e0c",
     "title": "Presto Auto Scaling at Eventbrite",
-    "url": "https://www.eventbrite.com/engineering/big-data-workloads-presto-auto-scaling",
+    "url": "https://www.eventbrite.com/engineering/big-data-workloads-presto-auto-scaling/",
     "company": "Eventbrite",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -3024,7 +3024,7 @@
   {
     "id": "4eef0eb211",
     "title": "Speed Up Presto with Alluxio Local Cache at Uber",
-    "url": "https://www.uber.com/en-MY/blog/speed-up-presto-with-alluxio-local-cache",
+    "url": "https://www.uber.com/en-MY/blog/speed-up-presto-with-alluxio-local-cache/",
     "company": "Uber",
     "section": "scalability",
     "topic": "Relational Databases"
@@ -3056,7 +3056,7 @@
   {
     "id": "fd364fcd0c",
     "title": "DynamoDB at Segment",
-    "url": "https://segment.com/blog/the-million-dollar-eng-problem",
+    "url": "https://segment.com/blog/the-million-dollar-eng-problem/",
     "company": "Segment",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3096,7 +3096,7 @@
   {
     "id": "431d5252e5",
     "title": "MPH: Fast and Compact Immutable Key-Value Stores at Indeed",
-    "url": "http://engineering.indeedblog.com/blog/2018/02/indeed-mph",
+    "url": "http://engineering.indeedblog.com/blog/2018/02/indeed-mph/",
     "company": "Indeed",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3112,7 +3112,7 @@
   {
     "id": "d69b29a7a1",
     "title": "Columnar Databases",
-    "url": "https://aws.amazon.com/nosql/columnar",
+    "url": "https://aws.amazon.com/nosql/columnar/",
     "company": "",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3216,7 +3216,7 @@
   {
     "id": "9017fa2c13",
     "title": "cstar: Cassandra Orchestration Tool at Spotify",
-    "url": "https://labs.spotify.com/2018/09/04/introducing-cstar-the-spotify-cassandra-orchestration-tool-now-open-source",
+    "url": "https://labs.spotify.com/2018/09/04/introducing-cstar-the-spotify-cassandra-orchestration-tool-now-open-source/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3224,7 +3224,7 @@
   {
     "id": "63b252c597",
     "title": "HBase",
-    "url": "https://hbase.apache.org",
+    "url": "https://hbase.apache.org/",
     "company": "",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3240,7 +3240,7 @@
   {
     "id": "0398339d21",
     "title": "HBase in Facebook Messages",
-    "url": "https://www.facebook.com/notes/facebook-engineering/the-underlying-technology-of-messages/454991608919",
+    "url": "https://www.facebook.com/notes/facebook-engineering/the-underlying-technology-of-messages/454991608919/",
     "company": "",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3248,7 +3248,7 @@
   {
     "id": "349be52225",
     "title": "HBase in Imgur Notification",
-    "url": "https://blog.imgur.com/2015/09/15/tech-tuesday-imgur-notifications-from-mysql-to-hbase",
+    "url": "https://blog.imgur.com/2015/09/15/tech-tuesday-imgur-notifications-from-mysql-to-hbase/",
     "company": "",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3280,7 +3280,7 @@
   {
     "id": "38e330228c",
     "title": "Redshift at GIPHY",
-    "url": "https://engineering.giphy.com/scaling-redshift-without-scaling-costs",
+    "url": "https://engineering.giphy.com/scaling-redshift-without-scaling-costs/",
     "company": "GIPHY",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3296,7 +3296,7 @@
   {
     "id": "6ad6c88eb2",
     "title": "Redshift at Drivy",
-    "url": "https://drivy.engineering/redshift_tips_ticks_part_1",
+    "url": "https://drivy.engineering/redshift_tips_ticks_part_1/",
     "company": "Drivy",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3368,7 +3368,7 @@
   {
     "id": "8e7c9d5748",
     "title": "Graph Databases",
-    "url": "https://www.eecs.harvard.edu/margo/papers/systor13-bench",
+    "url": "https://www.eecs.harvard.edu/margo/papers/systor13-bench/",
     "company": "",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3392,7 +3392,7 @@
   {
     "id": "9677b8d2c5",
     "title": "Akutan: Distributed Knowledge Graph Store at eBay",
-    "url": "https://tech.ebayinc.com/engineering/akutan-a-distributed-knowledge-graph-store",
+    "url": "https://tech.ebayinc.com/engineering/akutan-a-distributed-knowledge-graph-store/",
     "company": "eBay",
     "section": "scalability",
     "topic": "NoSQL Databases"
@@ -3400,7 +3400,7 @@
   {
     "id": "e28341545b",
     "title": "Time Series Databases",
-    "url": "https://www.influxdata.com/time-series-database",
+    "url": "https://www.influxdata.com/time-series-database/",
     "company": "",
     "section": "scalability",
     "topic": "Time Series Databases"
@@ -3408,7 +3408,7 @@
   {
     "id": "27fa11a79f",
     "title": "Beringei: High-performance Time Series Storage Engine at Facebook",
-    "url": "https://code.facebook.com/posts/952820474848503/beringei-a-high-performance-time-series-storage-engine",
+    "url": "https://code.facebook.com/posts/952820474848503/beringei-a-high-performance-time-series-storage-engine/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Time Series Databases"
@@ -3432,7 +3432,7 @@
   {
     "id": "8f4e283c3d",
     "title": "Heroic: Time Series Database at Spotify",
-    "url": "https://labs.spotify.com/2015/11/17/monitoring-at-spotify-introducing-heroic",
+    "url": "https://labs.spotify.com/2015/11/17/monitoring-at-spotify-introducing-heroic/",
     "company": "Spotify",
     "section": "scalability",
     "topic": "Time Series Databases"
@@ -3472,7 +3472,7 @@
   {
     "id": "a21248e9df",
     "title": "Druid - Real-time Analytics Database",
-    "url": "https://druid.apache.org",
+    "url": "https://druid.apache.org/",
     "company": "",
     "section": "scalability",
     "topic": "Time Series Databases"
@@ -3496,7 +3496,7 @@
   {
     "id": "0467c2b40c",
     "title": "Druid at eBay",
-    "url": "https://tech.ebayinc.com/engineering/monitoring-at-ebay-with-druid",
+    "url": "https://tech.ebayinc.com/engineering/monitoring-at-ebay-with-druid/",
     "company": "eBay",
     "section": "scalability",
     "topic": "Time Series Databases"
@@ -3512,7 +3512,7 @@
   {
     "id": "abca467c18",
     "title": "Distributed Repositories, Dependencies, and Configurations Management",
-    "url": "https://betterexplained.com/articles/intro-to-distributed-version-control-illustrated",
+    "url": "https://betterexplained.com/articles/intro-to-distributed-version-control-illustrated/",
     "company": "",
     "section": "scalability",
     "topic": "Distributed Repositories, Dependencies, and Configurations Management"
@@ -3520,7 +3520,7 @@
   {
     "id": "49b36892e5",
     "title": "DGit: Distributed Git at Github",
-    "url": "https://githubengineering.com/introducing-dgit",
+    "url": "https://githubengineering.com/introducing-dgit/",
     "company": "Github",
     "section": "scalability",
     "topic": "Distributed Repositories, Dependencies, and Configurations Management"
@@ -3536,7 +3536,7 @@
   {
     "id": "cb6ab76b46",
     "title": "Configuration Management for Distributed Systems at Flickr",
-    "url": "https://code.flickr.net/2016/03/24/configuration-management-for-distributed-systems-using-github-and-cfg4j",
+    "url": "https://code.flickr.net/2016/03/24/configuration-management-for-distributed-systems-using-github-and-cfg4j/",
     "company": "Flickr",
     "section": "scalability",
     "topic": "Distributed Repositories, Dependencies, and Configurations Management"
@@ -3544,7 +3544,7 @@
   {
     "id": "abb44dd3f0",
     "title": "Git Repository at Microsoft",
-    "url": "https://blogs.msdn.microsoft.com/bharry/2017/05/24/the-largest-git-repo-on-the-planet",
+    "url": "https://blogs.msdn.microsoft.com/bharry/2017/05/24/the-largest-git-repo-on-the-planet/",
     "company": "Microsoft",
     "section": "scalability",
     "topic": "Distributed Repositories, Dependencies, and Configurations Management"
@@ -3624,7 +3624,7 @@
   {
     "id": "0798a67e1f",
     "title": "Dynamic Configuration at GoDaddy",
-    "url": "https://sg.godaddy.com/engineering/2019/03/06/dynamic-configuration-for-nodejs",
+    "url": "https://sg.godaddy.com/engineering/2019/03/06/dynamic-configuration-for-nodejs/",
     "company": "GoDaddy",
     "section": "scalability",
     "topic": "Distributed Repositories, Dependencies, and Configurations Management"
@@ -3640,7 +3640,7 @@
   {
     "id": "baf6f0eac4",
     "title": "Scaling Continuous Integration and Continuous Delivery",
-    "url": "https://www.synopsys.com/blogs/software-security/agile-cicd-devops-glossary",
+    "url": "https://www.synopsys.com/blogs/software-security/agile-cicd-devops-glossary/",
     "company": "",
     "section": "scalability",
     "topic": "Scaling Continuous Integration and Continuous Delivery"
@@ -3648,7 +3648,7 @@
   {
     "id": "07ec4ad875",
     "title": "Continuous Integration Stack at Facebook",
-    "url": "https://code.fb.com/web/rapid-release-at-massive-scale",
+    "url": "https://code.fb.com/web/rapid-release-at-massive-scale/",
     "company": "Facebook",
     "section": "scalability",
     "topic": "Scaling Continuous Integration and Continuous Delivery"
@@ -3696,7 +3696,7 @@
   {
     "id": "5574ad3115",
     "title": "CI/CD at Betterment",
-    "url": "https://www.betterment.com/resources/ci-cd-shortening-the-feedback-loop",
+    "url": "https://www.betterment.com/resources/ci-cd-shortening-the-feedback-loop/",
     "company": "Betterment",
     "section": "scalability",
     "topic": "Scaling Continuous Integration and Continuous Delivery"
@@ -3768,7 +3768,7 @@
   {
     "id": "8015f6ad7a",
     "title": "Practical NoSQL Resilience Design Pattern for the Enterprise at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/practical-nosql-resilience-design-pattern-for-the-enterprise",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/practical-nosql-resilience-design-pattern-for-the-enterprise/",
     "company": "eBay",
     "section": "availability",
     "topic": "Resilience Engineering: Learning to Embrace Failure"
@@ -3784,7 +3784,7 @@
   {
     "id": "9b275f48be",
     "title": "Site Resiliency at Expedia",
-    "url": "https://www.infoq.com/presentations/expedia-website-resiliency",
+    "url": "https://www.infoq.com/presentations/expedia-website-resiliency?utm_source=presentations_about_Case_Study&utm_medium=link&utm_campaign=Case_Study",
     "company": "Expedia",
     "section": "availability",
     "topic": "Resilience Engineering: Learning to Embrace Failure"
@@ -3792,7 +3792,7 @@
   {
     "id": "b6a6feaeeb",
     "title": "Resiliency and Disaster Recovery with Kafka at eBay",
-    "url": "https://tech.ebayinc.com/engineering/resiliency-and-disaster-recovery-with-kafka",
+    "url": "https://tech.ebayinc.com/engineering/resiliency-and-disaster-recovery-with-kafka/",
     "company": "eBay",
     "section": "availability",
     "topic": "Resilience Engineering: Learning to Embrace Failure"
@@ -3800,7 +3800,7 @@
   {
     "id": "9b84325126",
     "title": "Disaster Recovery for Multi-Region Kafka at Uber",
-    "url": "https://eng.uber.com/kafka",
+    "url": "https://eng.uber.com/kafka/",
     "company": "Uber",
     "section": "availability",
     "topic": "Resilience Engineering: Learning to Embrace Failure"
@@ -3832,7 +3832,7 @@
   {
     "id": "e22f3f0156",
     "title": "Designing a Microservices Architecture for Failure",
-    "url": "https://blog.risingstack.com/designing-microservices-architecture-for-failure",
+    "url": "https://blog.risingstack.com/designing-microservices-architecture-for-failure/",
     "company": "",
     "section": "availability",
     "topic": "Failover"
@@ -3848,7 +3848,7 @@
   {
     "id": "b642d01019",
     "title": "Eliminate the Database for Higher Availability at American Express",
-    "url": "http://americanexpress.io/eliminate-the-database-for-higher-availability",
+    "url": "http://americanexpress.io/eliminate-the-database-for-higher-availability/",
     "company": "American Express",
     "section": "availability",
     "topic": "Failover"
@@ -3856,7 +3856,7 @@
   {
     "id": "b3996ddf77",
     "title": "Failover with Redis Sentinel at Vinted",
-    "url": "http://engineering.vinted.com/2015/09/03/failover-with-redis-sentinel",
+    "url": "http://engineering.vinted.com/2015/09/03/failover-with-redis-sentinel/",
     "company": "Vinted",
     "section": "availability",
     "topic": "Failover"
@@ -3864,7 +3864,7 @@
   {
     "id": "fa0f96b4cd",
     "title": "High-availability SaaS Infrastructure at FreeAgent",
-    "url": "http://engineering.freeagent.com/2017/02/06/ha-infrastructure-without-breaking-the-bank",
+    "url": "http://engineering.freeagent.com/2017/02/06/ha-infrastructure-without-breaking-the-bank/",
     "company": "FreeAgent",
     "section": "availability",
     "topic": "Failover"
@@ -3872,7 +3872,7 @@
   {
     "id": "97ecb79c84",
     "title": "MySQL High Availability at GitHub",
-    "url": "https://github.blog/2018-06-20-mysql-high-availability-at-github",
+    "url": "https://github.blog/2018-06-20-mysql-high-availability-at-github/",
     "company": "GitHub",
     "section": "availability",
     "topic": "Failover"
@@ -3880,7 +3880,7 @@
   {
     "id": "5e3f61ca7c",
     "title": "MySQL High Availability at Eventbrite",
-    "url": "https://www.eventbrite.com/engineering/mysql-high-availability-at-eventbrite",
+    "url": "https://www.eventbrite.com/engineering/mysql-high-availability-at-eventbrite/",
     "company": "Eventbrite",
     "section": "availability",
     "topic": "Failover"
@@ -3896,7 +3896,7 @@
   {
     "id": "3274c3a6a2",
     "title": "Load Balancing",
-    "url": "https://blog.vivekpanyam.com/scaling-a-web-service-load-balancing",
+    "url": "https://blog.vivekpanyam.com/scaling-a-web-service-load-balancing/",
     "company": "",
     "section": "availability",
     "topic": "Load Balancing"
@@ -3928,7 +3928,7 @@
   {
     "id": "efd2eea613",
     "title": "DHCPLB: DHCP Load Balancer at Facebook",
-    "url": "https://code.facebook.com/posts/1734309626831603/dhcplb-an-open-source-load-balancer",
+    "url": "https://code.facebook.com/posts/1734309626831603/dhcplb-an-open-source-load-balancer/",
     "company": "Facebook",
     "section": "availability",
     "topic": "Load Balancing"
@@ -3936,7 +3936,7 @@
   {
     "id": "97ccf0db70",
     "title": "Katran: Scalable Network Load Balancer at Facebook",
-    "url": "https://code.facebook.com/posts/1906146702752923/open-sourcing-katran-a-scalable-network-load-balancer",
+    "url": "https://code.facebook.com/posts/1906146702752923/open-sourcing-katran-a-scalable-network-load-balancer/",
     "company": "Facebook",
     "section": "availability",
     "topic": "Load Balancing"
@@ -3984,7 +3984,7 @@
   {
     "id": "d98b4a3ce4",
     "title": "Load Balancing at Github",
-    "url": "https://githubengineering.com/introducing-glb",
+    "url": "https://githubengineering.com/introducing-glb/",
     "company": "Github",
     "section": "availability",
     "topic": "Load Balancing"
@@ -4008,7 +4008,7 @@
   {
     "id": "add74ba327",
     "title": "QALM: QoS Load Management Framework at Uber",
-    "url": "https://eng.uber.com/qalm",
+    "url": "https://eng.uber.com/qalm/",
     "company": "Uber",
     "section": "availability",
     "topic": "Load Balancing"
@@ -4064,7 +4064,7 @@
   {
     "id": "450d3daa76",
     "title": "Rate Limiting",
-    "url": "https://www.keycdn.com/support/rate-limiting",
+    "url": "https://www.keycdn.com/support/rate-limiting/",
     "company": "",
     "section": "availability",
     "topic": "Rate Limiting"
@@ -4072,7 +4072,7 @@
   {
     "id": "071b38b4d0",
     "title": "Rate Limiting for Scaling to Millions of Domains at Cloudflare",
-    "url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things",
+    "url": "https://blog.cloudflare.com/counting-things-a-lot-of-different-things/",
     "company": "Cloudflare",
     "section": "availability",
     "topic": "Rate Limiting"
@@ -4152,7 +4152,7 @@
   {
     "id": "5fbb73ae76",
     "title": "Autoscaling Jenkins at Trivago",
-    "url": "http://tech.trivago.com/2017/02/17/your-definite-guide-for-autoscaling-jenkins",
+    "url": "http://tech.trivago.com/2017/02/17/your-definite-guide-for-autoscaling-jenkins/",
     "company": "Trivago",
     "section": "availability",
     "topic": "Autoscaling"
@@ -4160,7 +4160,7 @@
   {
     "id": "5877fa1c2e",
     "title": "Autoscaling Pub-Sub Consumers at Spotify",
-    "url": "https://labs.spotify.com/2017/11/20/autoscaling-pub-sub-consumers",
+    "url": "https://labs.spotify.com/2017/11/20/autoscaling-pub-sub-consumers/",
     "company": "Spotify",
     "section": "availability",
     "topic": "Autoscaling"
@@ -4168,7 +4168,7 @@
   {
     "id": "dea61b5012",
     "title": "Autoscaling Bigtable Clusters based on CPU Load at Spotify",
-    "url": "https://labs.spotify.com/2018/12/18/bigtable-autoscaler-saving-money-and-time-using-managed-storage",
+    "url": "https://labs.spotify.com/2018/12/18/bigtable-autoscaler-saving-money-and-time-using-managed-storage/",
     "company": "Spotify",
     "section": "availability",
     "topic": "Autoscaling"
@@ -4236,7 +4236,7 @@
   {
     "id": "7f9b2bf730",
     "title": "Supporting Global Events at Facebook",
-    "url": "https://code.facebook.com/posts/166966743929963/how-production-engineers-support-global-events-on-facebook",
+    "url": "https://code.facebook.com/posts/166966743929963/how-production-engineers-support-global-events-on-facebook/",
     "company": "Facebook",
     "section": "availability"
   },
@@ -4264,7 +4264,7 @@
   {
     "id": "d1ea459c5c",
     "title": "High Availability with Distributed DB on Kubernetes at Airbnb",
-    "url": "https://airbnb.tech/infrastructure/achieving-high-availability-with-distributed-database-on-kubernetes-at-airbnb",
+    "url": "https://airbnb.tech/infrastructure/achieving-high-availability-with-distributed-database-on-kubernetes-at-airbnb/",
     "company": "Airbnb",
     "section": "availability"
   },
@@ -4317,7 +4317,7 @@
   {
     "id": "4b3ec16a9c",
     "title": "Protector: Circuit Breaker for Time Series Databases at Trivago",
-    "url": "http://tech.trivago.com/2016/02/23/protector",
+    "url": "http://tech.trivago.com/2016/02/23/protector/",
     "company": "Trivago",
     "section": "stability",
     "topic": "Circuit Breaker"
@@ -4373,7 +4373,7 @@
   {
     "id": "8a0e03de71",
     "title": "Enforce Timeout: A Reliability Methodology at DoorDash",
-    "url": "https://doordash.engineering/2018/12/21/enforce-timeout-a-doordash-reliability-methodology",
+    "url": "https://doordash.engineering/2018/12/21/enforce-timeout-a-doordash-reliability-methodology/",
     "company": "DoorDash",
     "section": "stability",
     "topic": "Timeouts"
@@ -4381,7 +4381,7 @@
   {
     "id": "64e3bba5de",
     "title": "Troubleshooting a Connection Timeout Issue with tcp_tw_recycle Enabled at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/a-vip-connection-timeout-issue-caused-by-snat-and-tcp-tw-recycle",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/a-vip-connection-timeout-issue-caused-by-snat-and-tcp-tw-recycle/",
     "company": "eBay",
     "section": "stability",
     "topic": "Timeouts"
@@ -4431,7 +4431,7 @@
   {
     "id": "8b406ef3a0",
     "title": "Performance Optimization on OS, Storage, Database, Network",
-    "url": "https://stackify.com/application-performance-metrics",
+    "url": "https://stackify.com/application-performance-metrics/",
     "company": "",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4455,7 +4455,7 @@
   {
     "id": "9df1dcaa1f",
     "title": "Compression Techniques to Solve Network I/O Bottlenecks at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/how-ebays-shopping-cart-used-compression-techniques-to-solve-network-io-bottlenecks",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/how-ebays-shopping-cart-used-compression-techniques-to-solve-network-io-bottlenecks/",
     "company": "eBay",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4479,7 +4479,7 @@
   {
     "id": "0f18b14c8c",
     "title": "Live Downsizing Google Cloud Persistent Disks (PD-SSD) at Mixpanel",
-    "url": "https://engineering.mixpanel.com/2018/07/31/live-downsizing-google-cloud-pds-for-fun-and-profit",
+    "url": "https://engineering.mixpanel.com/2018/07/31/live-downsizing-google-cloud-pds-for-fun-and-profit/",
     "company": "Mixpanel",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4487,7 +4487,7 @@
   {
     "id": "274d36f4a5",
     "title": "Decreasing RAM Usage by 40% Using jemalloc with Python & Celery at Zapier",
-    "url": "https://zapier.com/engineering/celery-python-jemalloc",
+    "url": "https://zapier.com/engineering/celery-python-jemalloc/",
     "company": "Zapier",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4503,7 +4503,7 @@
   {
     "id": "111375e33c",
     "title": "Continuous Load Testing at Slack",
-    "url": "https://slack.engineering/continuous-load-testing",
+    "url": "https://slack.engineering/continuous-load-testing/",
     "company": "Slack",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4559,7 +4559,7 @@
   {
     "id": "c26e3fd505",
     "title": "Optimizing CAL Report Hadoop MapReduce Jobs at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/optimization-of-cal-report-hadoop-mapreduce-job",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/optimization-of-cal-report-hadoop-mapreduce-job/",
     "company": "eBay",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4567,7 +4567,7 @@
   {
     "id": "2319554035",
     "title": "Performance Tuning on Quartz Scheduler at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/performance-tuning-on-quartz-scheduler",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/performance-tuning-on-quartz-scheduler/",
     "company": "eBay",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4647,7 +4647,7 @@
   {
     "id": "12c845b814",
     "title": "Improving HDFS I/O Utilization for Efficiency at Uber",
-    "url": "https://eng.uber.com/improving-hdfs-i-o-utilization-for-efficiency",
+    "url": "https://eng.uber.com/improving-hdfs-i-o-utilization-for-efficiency/",
     "company": "Uber",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4655,7 +4655,7 @@
   {
     "id": "5ec2229e3b",
     "title": "Cloud Jewels: Estimating kWh in the Cloud at Etsy",
-    "url": "https://codeascraft.com/2020/04/23/cloud-jewels-estimating-kwh-in-the-cloud",
+    "url": "https://codeascraft.com/2020/04/23/cloud-jewels-estimating-kwh-in-the-cloud/",
     "company": "Etsy",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4663,7 +4663,7 @@
   {
     "id": "fd6e3e0db5",
     "title": "Unthrottled: Fixing CPU Limits in the Cloud (2 parts) at Indeed",
-    "url": "https://engineering.indeedblog.com/blog/2019/12/unthrottled-fixing-cpu-limits-in-the-cloud",
+    "url": "https://engineering.indeedblog.com/blog/2019/12/unthrottled-fixing-cpu-limits-in-the-cloud/",
     "company": "Indeed",
     "section": "performance",
     "topic": "Performance Optimization on OS, Storage, Database, Network"
@@ -4727,7 +4727,7 @@
   {
     "id": "5d876ddb21",
     "title": "Performance Impact of Removing Out of Band Garbage Collector (OOBGC) at Github",
-    "url": "https://githubengineering.com/removing-oobgc",
+    "url": "https://githubengineering.com/removing-oobgc/",
     "company": "Github",
     "section": "performance",
     "topic": "Performance Optimization by Tuning Garbage Collection"
@@ -4751,7 +4751,7 @@
   {
     "id": "f15958420f",
     "title": "Tuning JVM Memory for Large-scale Services at Uber",
-    "url": "https://eng.uber.com/jvm-tuning-garbage-collection",
+    "url": "https://eng.uber.com/jvm-tuning-garbage-collection/",
     "company": "Uber",
     "section": "performance",
     "topic": "Performance Optimization by Tuning Garbage Collection"
@@ -4775,7 +4775,7 @@
   {
     "id": "223d85947e",
     "title": "Performance Optimization on Image, Video, Page Load",
-    "url": "https://developers.google.com/web/fundamentals/performance/why-performance-matters",
+    "url": "https://developers.google.com/web/fundamentals/performance/why-performance-matters/",
     "company": "",
     "section": "performance",
     "topic": "Performance Optimization on Image, Video, Page Load"
@@ -4783,7 +4783,7 @@
   {
     "id": "c2af7a5c6e",
     "title": "Optimizing 360 Photos at Scale at Facebook",
-    "url": "https://code.facebook.com/posts/129055711052260/optimizing-360-photos-at-scale",
+    "url": "https://code.facebook.com/posts/129055711052260/optimizing-360-photos-at-scale/",
     "company": "Facebook",
     "section": "performance",
     "topic": "Performance Optimization on Image, Video, Page Load"
@@ -4791,7 +4791,7 @@
   {
     "id": "e669271f61",
     "title": "Reducing Image File Size in the Photos Infrastructure at Etsy",
-    "url": "https://codeascraft.com/2017/05/30/reducing-image-file-size-at-etsy",
+    "url": "https://codeascraft.com/2017/05/30/reducing-image-file-size-at-etsy/",
     "company": "Etsy",
     "section": "performance",
     "topic": "Performance Optimization on Image, Video, Page Load"
@@ -4839,7 +4839,7 @@
   {
     "id": "1a910ac0b9",
     "title": "Improving Homepage Performance at Zillow",
-    "url": "https://www.zillow.com/engineering/improving-homepage-performance",
+    "url": "https://www.zillow.com/engineering/improving-homepage-performance/",
     "company": "Zillow",
     "section": "performance",
     "topic": "Performance Optimization on Image, Video, Page Load"
@@ -4911,7 +4911,7 @@
   {
     "id": "816ad0c441",
     "title": "Speeding Up Redis with Compression at DoorDash",
-    "url": "https://doordash.engineering/2019/01/02/speeding-up-redis-with-compression",
+    "url": "https://doordash.engineering/2019/01/02/speeding-up-redis-with-compression/",
     "company": "DoorDash",
     "section": "performance",
     "topic": "Performance Optimization by Brotli Compression"
@@ -4919,7 +4919,7 @@
   {
     "id": "7476464969",
     "title": "Performance Optimization on Languages and Frameworks",
-    "url": "https://www.techempower.com/benchmarks",
+    "url": "https://www.techempower.com/benchmarks/",
     "company": "",
     "section": "performance",
     "topic": "Performance Optimization on Languages and Frameworks"
@@ -4959,7 +4959,7 @@
   {
     "id": "4504aaf105",
     "title": "Go at Trivago",
-    "url": "https://tech.trivago.com/2020/03/02/why-we-chose-go",
+    "url": "https://tech.trivago.com/2020/03/02/why-we-chose-go/",
     "company": "Trivago",
     "section": "performance",
     "topic": "Performance Optimization on Languages and Frameworks"
@@ -4967,7 +4967,7 @@
   {
     "id": "bff88aec0f",
     "title": "TypeScript at Etsy",
-    "url": "https://codeascraft.com/2021/11/08/etsys-journey-to-typescript",
+    "url": "https://codeascraft.com/2021/11/08/etsys-journey-to-typescript/",
     "company": "Etsy",
     "section": "performance",
     "topic": "Performance Optimization on Languages and Frameworks"
@@ -4983,7 +4983,7 @@
   {
     "id": "b0124fb8c0",
     "title": "Kotlin at DoorDash",
-    "url": "https://doordash.engineering/2022/03/22/how-to-leverage-functional-programming-in-kotlin-to-write-better-cleaner-code",
+    "url": "https://doordash.engineering/2022/03/22/how-to-leverage-functional-programming-in-kotlin-to-write-better-cleaner-code/",
     "company": "DoorDash",
     "section": "performance",
     "topic": "Performance Optimization on Languages and Frameworks"
@@ -5039,7 +5039,7 @@
   {
     "id": "857369b56b",
     "title": "Data Race Patterns in Go at Uber",
-    "url": "https://eng.uber.com/data-race-patterns-in-go",
+    "url": "https://eng.uber.com/data-race-patterns-in-go/",
     "company": "Uber",
     "section": "performance",
     "topic": "Performance Optimization on Languages and Frameworks"
@@ -5063,7 +5063,7 @@
   {
     "id": "823839cf2f",
     "title": "Data Platform at Uber",
-    "url": "https://eng.uber.com/uber-big-data-platform",
+    "url": "https://eng.uber.com/uber-big-data-platform/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5103,7 +5103,7 @@
   {
     "id": "03f4966e3d",
     "title": "Data Platform at DoorDash",
-    "url": "https://doordash.engineering/2020/09/25/how-doordash-is-scaling-its-data-platform",
+    "url": "https://doordash.engineering/2020/09/25/how-doordash-is-scaling-its-data-platform/",
     "company": "DoorDash",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5151,7 +5151,7 @@
   {
     "id": "4ad074e3b1",
     "title": "Data Orchestration Service at Spotify",
-    "url": "https://engineering.atspotify.com/2022/03/why-we-switched-our-data-orchestration-service",
+    "url": "https://engineering.atspotify.com/2022/03/why-we-switched-our-data-orchestration-service/",
     "company": "Spotify",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5159,7 +5159,7 @@
   {
     "id": "75c6e6bb84",
     "title": "Big Data Processing (2 parts) at Spotify",
-    "url": "https://labs.spotify.com/2017/10/23/big-data-processing-at-spotify-the-road-to-scio-part-2",
+    "url": "https://labs.spotify.com/2017/10/23/big-data-processing-at-spotify-the-road-to-scio-part-2/",
     "company": "Spotify",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5239,7 +5239,7 @@
   {
     "id": "3d7867cc2d",
     "title": "Real-Time Analytics for Mobile App Crashes using Apache Pinot at Uber",
-    "url": "https://www.uber.com/en-SG/blog/real-time-analytics-for-mobile-app-crashes",
+    "url": "https://www.uber.com/en-SG/blog/real-time-analytics-for-mobile-app-crashes/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5247,7 +5247,7 @@
   {
     "id": "bd9a5a1350",
     "title": "HALO: Hardware Analytics and Lifecycle Optimization at Facebook",
-    "url": "https://code.fb.com/data-center-engineering/hardware-analytics-and-lifecycle-optimization-halo-at-facebook",
+    "url": "https://code.fb.com/data-center-engineering/hardware-analytics-and-lifecycle-optimization-halo-at-facebook/",
     "company": "Facebook",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5255,7 +5255,7 @@
   {
     "id": "072c66580c",
     "title": "RBEA: Real-time Analytics Platform at King",
-    "url": "https://techblog.king.com/rbea-scalable-real-time-analytics-king",
+    "url": "https://techblog.king.com/rbea-scalable-real-time-analytics-king/",
     "company": "King",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5263,7 +5263,7 @@
   {
     "id": "c6b440fcb9",
     "title": "AresDB: GPU-Powered Real-time Analytics Engine at Uber",
-    "url": "https://eng.uber.com/aresdb",
+    "url": "https://eng.uber.com/aresdb/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5271,7 +5271,7 @@
   {
     "id": "81a9011df8",
     "title": "AthenaX: Streaming Analytics Platform at Uber",
-    "url": "https://eng.uber.com/athenax",
+    "url": "https://eng.uber.com/athenax/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5279,7 +5279,7 @@
   {
     "id": "d15b8f26a9",
     "title": "Jupiter: Config Driven Adtech Batch Ingestion Platform at Uber",
-    "url": "https://www.uber.com/en-SG/blog/jupiter-batch-ingestion-platform",
+    "url": "https://www.uber.com/en-SG/blog/jupiter-batch-ingestion-platform/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5303,7 +5303,7 @@
   {
     "id": "dc2be0ab6a",
     "title": "Databook: Turning Big Data into Knowledge with Metadata at Uber",
-    "url": "https://eng.uber.com/databook",
+    "url": "https://eng.uber.com/databook/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5319,7 +5319,7 @@
   {
     "id": "14f9183c0c",
     "title": "Maze: Funnel Visualization Platform at Uber",
-    "url": "https://eng.uber.com/maze",
+    "url": "https://eng.uber.com/maze/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5343,7 +5343,7 @@
   {
     "id": "8a9bbfe2ce",
     "title": "Accelerator: Fast Data Processing Framework at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/announcing-the-accelerator-processing-1-000-000-000-lines-per-second-on-a-single-computer",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/announcing-the-accelerator-processing-1-000-000-000-lines-per-second-on-a-single-computer/",
     "company": "eBay",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5383,7 +5383,7 @@
   {
     "id": "4bd1e3a493",
     "title": "Experimentation Platform (2 parts) at Spotify",
-    "url": "https://engineering.atspotify.com/2020/11/02/spotifys-new-experimentation-platform-part-2",
+    "url": "https://engineering.atspotify.com/2020/11/02/spotifys-new-experimentation-platform-part-2/",
     "company": "Spotify",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5439,7 +5439,7 @@
   {
     "id": "7e2fff7b4e",
     "title": "Structured Data at Etsy",
-    "url": "https://codeascraft.com/2019/07/31/an-introduction-to-structured-data-at-etsy",
+    "url": "https://codeascraft.com/2019/07/31/an-introduction-to-structured-data-at-etsy/",
     "company": "Etsy",
     "section": "intelligence",
     "topic": "Big Data"
@@ -5503,7 +5503,7 @@
   {
     "id": "cf3222c196",
     "title": "Machine Learning Platform at Etsy",
-    "url": "https://codeascraft.com/2021/12/21/redesigning-etsys-machine-learning-platform",
+    "url": "https://codeascraft.com/2021/12/21/redesigning-etsys-machine-learning-platform/",
     "company": "Etsy",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5519,7 +5519,7 @@
   {
     "id": "39ff5c7799",
     "title": "Scaling AI/ML Infrastructure at Uber",
-    "url": "https://www.uber.com/en-SG/blog/scaling-ai-ml-infrastructure-at-uber",
+    "url": "https://www.uber.com/en-SG/blog/scaling-ai-ml-infrastructure-at-uber/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5551,7 +5551,7 @@
   {
     "id": "15949b72b1",
     "title": "Infrastructure to Run User Forecasts at Spotify",
-    "url": "https://engineering.atspotify.com/2022/06/how-we-built-infrastructure-to-run-user-forecasts-at-spotify",
+    "url": "https://engineering.atspotify.com/2022/06/how-we-built-infrastructure-to-run-user-forecasts-at-spotify/",
     "company": "Spotify",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5559,7 +5559,7 @@
   {
     "id": "cbef7b8010",
     "title": "Aroma: Using ML for Code Recommendation at Facebook",
-    "url": "https://code.fb.com/developer-tools/aroma",
+    "url": "https://code.fb.com/developer-tools/aroma/",
     "company": "Facebook",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5583,7 +5583,7 @@
   {
     "id": "2708f23714",
     "title": "Horovod: Open Source Distributed Deep Learning Framework for TensorFlow at Uber",
-    "url": "https://eng.uber.com/horovod",
+    "url": "https://eng.uber.com/horovod/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5591,7 +5591,7 @@
   {
     "id": "05cf5266ac",
     "title": "Genie: Gen AI On-Call Copilot at Uber",
-    "url": "https://www.uber.com/blog/genie-ubers-gen-ai-on-call-copilot",
+    "url": "https://www.uber.com/blog/genie-ubers-gen-ai-on-call-copilot/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5599,7 +5599,7 @@
   {
     "id": "5a74bb3770",
     "title": "COTA: Improving Customer Care with NLP & Machine Learning at Uber",
-    "url": "https://eng.uber.com/cota",
+    "url": "https://eng.uber.com/cota/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5607,7 +5607,7 @@
   {
     "id": "f6e22e5411",
     "title": "Manifold: Model-Agnostic Visual Debugging Tool for Machine Learning at Uber",
-    "url": "https://eng.uber.com/manifold",
+    "url": "https://eng.uber.com/manifold/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5615,7 +5615,7 @@
   {
     "id": "3a7fb94e4f",
     "title": "Repo-Topix: Topic Extraction Framework at Github",
-    "url": "https://githubengineering.com/topics",
+    "url": "https://githubengineering.com/topics/",
     "company": "Github",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5631,7 +5631,7 @@
   {
     "id": "21be5d449c",
     "title": "Altus Care: Applying a Chatbot to Platform Engineering at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/altus-care-apply-chatbot-to-ebay-platform-engineering",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/altus-care-apply-chatbot-to-ebay-platform-engineering/",
     "company": "eBay",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5639,7 +5639,7 @@
   {
     "id": "d6623bc377",
     "title": "PyKrylov: Accelerating Machine Learning Research at eBay",
-    "url": "https://tech.ebayinc.com/engineering/pykrylov-accelerating-machine-learning-research-at-ebay",
+    "url": "https://tech.ebayinc.com/engineering/pykrylov-accelerating-machine-learning-research-at-ebay/",
     "company": "eBay",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5647,7 +5647,7 @@
   {
     "id": "ffcf146ace",
     "title": "Box Graph: Spontaneous Social Network at Box",
-    "url": "https://blog.box.com/blog/box-graph-how-we-built-spontaneous-social-network",
+    "url": "https://blog.box.com/blog/box-graph-how-we-built-spontaneous-social-network/",
     "company": "Box",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5735,7 +5735,7 @@
   {
     "id": "fb850d4257",
     "title": "Improving Photo Selection With Deep Learning at TripAdvisor",
-    "url": "http://engineering.tripadvisor.com/improving-tripadvisor-photo-selection-deep-learning",
+    "url": "http://engineering.tripadvisor.com/improving-tripadvisor-photo-selection-deep-learning/",
     "company": "TripAdvisor",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5743,7 +5743,7 @@
   {
     "id": "fc2d3ce376",
     "title": "Personalized Recommendations for Experiences Using Deep Learning at TripAdvisor",
-    "url": "https://www.tripadvisor.com/engineering/personalized-recommendations-for-experiences-using-deep-learning",
+    "url": "https://www.tripadvisor.com/engineering/personalized-recommendations-for-experiences-using-deep-learning/",
     "company": "TripAdvisor",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5823,7 +5823,7 @@
   {
     "id": "0c4dd9168a",
     "title": "Machine Learning at Jane Street",
-    "url": "https://blog.janestreet.com/real-world-machine-learning-part-1",
+    "url": "https://blog.janestreet.com/real-world-machine-learning-part-1/",
     "company": "Jane Street",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5855,7 +5855,7 @@
   {
     "id": "112280526a",
     "title": "Similarity Search at Flickr",
-    "url": "https://code.flickr.net/2017/03/07/introducing-similarity-search-at-flickr",
+    "url": "https://code.flickr.net/2017/03/07/introducing-similarity-search-at-flickr/",
     "company": "Flickr",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5863,7 +5863,7 @@
   {
     "id": "f7dde6ce3a",
     "title": "Large-Scale Machine Learning Pipeline for Job Recommendations at Indeed",
-    "url": "http://engineering.indeedblog.com/blog/2016/04/building-a-large-scale-machine-learning-pipeline-for-job-recommendations",
+    "url": "http://engineering.indeedblog.com/blog/2016/04/building-a-large-scale-machine-learning-pipeline-for-job-recommendations/",
     "company": "Indeed",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5871,7 +5871,7 @@
   {
     "id": "47929309d2",
     "title": "Deep Learning from Prototype to Production at Taboola",
-    "url": "http://engineering.taboola.com/deep-learning-from-prototype-to-production",
+    "url": "http://engineering.taboola.com/deep-learning-from-prototype-to-production/",
     "company": "Taboola",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5895,7 +5895,7 @@
   {
     "id": "f2bd0cafd7",
     "title": "Clustering with the Dirichlet Process Mixture Model in Scala at Monsanto",
-    "url": "http://engineering.monsanto.com/2015/11/23/chinese-restaurant-process",
+    "url": "http://engineering.monsanto.com/2015/11/23/chinese-restaurant-process/",
     "company": "Monsanto",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5911,7 +5911,7 @@
   {
     "id": "17d3e300e1",
     "title": "Forecasting at Uber",
-    "url": "https://eng.uber.com/forecasting-introduction",
+    "url": "https://eng.uber.com/forecasting-introduction/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5919,7 +5919,7 @@
   {
     "id": "7a99b72efb",
     "title": "Financial Forecasting at Uber",
-    "url": "https://eng.uber.com/transforming-financial-forecasting-machine-learning",
+    "url": "https://eng.uber.com/transforming-financial-forecasting-machine-learning/",
     "company": "Uber",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5935,7 +5935,7 @@
   {
     "id": "35ee90da05",
     "title": "GUI Testing Powered by Deep Learning at eBay",
-    "url": "https://www.ebayinc.com/stories/blogs/tech/gui-testing-powered-by-deep-learning",
+    "url": "https://www.ebayinc.com/stories/blogs/tech/gui-testing-powered-by-deep-learning/",
     "company": "eBay",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5943,7 +5943,7 @@
   {
     "id": "7ff340ec91",
     "title": "Scaling Machine Learning to Recommend Driving Routes at Pivotal",
-    "url": "http://engineering.pivotal.io/post/scaling-machine-learning-to-recommend-driving-routes",
+    "url": "http://engineering.pivotal.io/post/scaling-machine-learning-to-recommend-driving-routes/",
     "company": "Pivotal",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -5967,7 +5967,7 @@
   {
     "id": "82cc4c66c6",
     "title": "Modeling User Journeys via Semantic Embeddings at Etsy",
-    "url": "https://codeascraft.com/2018/07/12/modeling-user-journey-via-semantic-embeddings",
+    "url": "https://codeascraft.com/2018/07/12/modeling-user-journey-via-semantic-embeddings/",
     "company": "Etsy",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6015,7 +6015,7 @@
   {
     "id": "d5b9e0da96",
     "title": "3D Home Backend Algorithms at Zillow",
-    "url": "https://www.zillow.com/engineering/behind-zillow-3d-home-backend-algorithms",
+    "url": "https://www.zillow.com/engineering/behind-zillow-3d-home-backend-algorithms/",
     "company": "Zillow",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6047,7 +6047,7 @@
   {
     "id": "628e5aad56",
     "title": "Jobs Filter at Indeed",
-    "url": "https://engineering.indeedblog.com/blog/2019/09/jobs-filter",
+    "url": "https://engineering.indeedblog.com/blog/2019/09/jobs-filter/",
     "company": "Indeed",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6063,7 +6063,7 @@
   {
     "id": "d288c277b9",
     "title": "Music Personalization at Spotify",
-    "url": "https://labs.spotify.com/2016/08/07/commodity-music-ml-services",
+    "url": "https://labs.spotify.com/2016/08/07/commodity-music-ml-services/",
     "company": "Spotify",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6071,7 +6071,7 @@
   {
     "id": "4305993b27",
     "title": "Deep Learning for Domain Name Valuation at GoDaddy",
-    "url": "https://sg.godaddy.com/engineering/2019/07/26/domain-name-valuation",
+    "url": "https://sg.godaddy.com/engineering/2019/07/26/domain-name-valuation/",
     "company": "GoDaddy",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6087,7 +6087,7 @@
   {
     "id": "a7843d5dc1",
     "title": "Personalized Search at Etsy",
-    "url": "https://codeascraft.com/2020/10/29/bringing-personalized-search-to-etsy",
+    "url": "https://codeascraft.com/2020/10/29/bringing-personalized-search-to-etsy/",
     "company": "Etsy",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6103,7 +6103,7 @@
   {
     "id": "20fe63cd1b",
     "title": "Context-Specific Bidding System at Etsy",
-    "url": "https://codeascraft.com/2021/03/23/how-we-built-a-context-specific-bidding-system-for-etsy-ads",
+    "url": "https://codeascraft.com/2021/03/23/how-we-built-a-context-specific-bidding-system-for-etsy-ads/",
     "company": "Etsy",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6135,7 +6135,7 @@
   {
     "id": "4d43c3ddbc",
     "title": "Similarity Engine at eBay",
-    "url": "https://tech.ebayinc.com/engineering/ebays-blazingly-fast-billion-scale-vector-similarity-engine",
+    "url": "https://tech.ebayinc.com/engineering/ebays-blazingly-fast-billion-scale-vector-similarity-engine/",
     "company": "eBay",
     "section": "intelligence",
     "topic": "Distributed Machine Learning"
@@ -6172,7 +6172,7 @@
   {
     "id": "d8e23f13d8",
     "title": "Architecture of Evernote",
-    "url": "https://evernote.com/blog/a-digest-of-evernotes-architecture",
+    "url": "https://evernote.com/blog/a-digest-of-evernotes-architecture/",
     "company": "",
     "section": "architecture"
   },
@@ -6200,7 +6200,7 @@
   {
     "id": "21b867725e",
     "title": "Architecture of API Gateway at Uber",
-    "url": "https://eng.uber.com/architecture-api-gateway",
+    "url": "https://eng.uber.com/architecture-api-gateway/",
     "company": "Uber",
     "section": "architecture"
   },
@@ -6221,7 +6221,7 @@
   {
     "id": "0f390af97c",
     "title": "Lightweight Distributed Architecture to Handle Thousands of Library Releases at eBay",
-    "url": "https://tech.ebayinc.com/engineering/a-lightweight-distributed-architecture-to-handle-thousands-of-library-releases-at-ebay",
+    "url": "https://tech.ebayinc.com/engineering/a-lightweight-distributed-architecture-to-handle-thousands-of-library-releases-at-ebay/",
     "company": "eBay",
     "section": "architecture"
   },
@@ -6411,7 +6411,7 @@
   {
     "id": "de41a9f300",
     "title": "Bank Backend at Monzo",
-    "url": "https://monzo.com/blog/2016/09/19/building-a-modern-bank-backend",
+    "url": "https://monzo.com/blog/2016/09/19/building-a-modern-bank-backend/",
     "company": "Monzo",
     "section": "architecture",
     "topic": "Architectures of Finance, Banking, and Payment Systems"
@@ -6443,7 +6443,7 @@
   {
     "id": "5bce7c1838",
     "title": "Tech Stack at TransferWise",
-    "url": "http://tech.transferwise.com/the-transferwise-stack-heartbeat-of-our-little-revolution",
+    "url": "http://tech.transferwise.com/the-transferwise-stack-heartbeat-of-our-little-revolution/",
     "company": "TransferWise",
     "section": "architecture",
     "topic": "Architectures of Finance, Banking, and Payment Systems"
@@ -6475,7 +6475,7 @@
   {
     "id": "1c4903537d",
     "title": "Handles Millions of Digital Transactions Safely Everyday at Paytm",
-    "url": "https://paytm.com/blog/engineering/how-paytm-handles-millions-of-digital-transactions-safely-everyday",
+    "url": "https://paytm.com/blog/engineering/how-paytm-handles-millions-of-digital-transactions-safely-everyday/",
     "company": "Paytm",
     "section": "architecture",
     "topic": "Architectures of Finance, Banking, and Payment Systems"
@@ -6483,7 +6483,7 @@
   {
     "id": "fd49cb4d14",
     "title": "Billing and Payment Platform at Grammarly",
-    "url": "https://www.grammarly.com/blog/engineering/billing-and-payments-platform",
+    "url": "https://www.grammarly.com/blog/engineering/billing-and-payments-platform/",
     "company": "Grammarly",
     "section": "architecture",
     "topic": "Architectures of Finance, Banking, and Payment Systems"
@@ -6491,7 +6491,7 @@
   {
     "id": "04a7af816e",
     "title": "Designing Large-Scale Systems",
-    "url": "https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods",
+    "url": "https://www.somethingsimilar.com/2013/01/14/notes-on-distributed-systems-for-young-bloods/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6499,7 +6499,7 @@
   {
     "id": "2b69661f3a",
     "title": "My Scaling Hero - Jeff Atwood (a dose of Endorphins before your interview, JK)",
-    "url": "https://blog.codinghorror.com/my-scaling-hero",
+    "url": "https://blog.codinghorror.com/my-scaling-hero/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6515,7 +6515,7 @@
   {
     "id": "74dae6c9f7",
     "title": "Introduction to Architecting Systems for Scale",
-    "url": "https://lethain.com/introduction-to-architecting-systems-for-scale",
+    "url": "https://lethain.com/introduction-to-architecting-systems-for-scale/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6531,7 +6531,7 @@
   {
     "id": "40440c5bf0",
     "title": "8 Things You Need to Know Before a System Design Interview",
-    "url": "http://blog.gainlo.co/index.php/2015/10/22/8-things-you-need-to-know-before-system-design-interviews",
+    "url": "http://blog.gainlo.co/index.php/2015/10/22/8-things-you-need-to-know-before-system-design-interviews/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6555,7 +6555,7 @@
   {
     "id": "1c9b217503",
     "title": "Cloud Big Data Design Patterns - Lynn Langit",
-    "url": "https://lynnlangit.com/2017/03/14/beyond-relational",
+    "url": "https://lynnlangit.com/2017/03/14/beyond-relational/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6571,7 +6571,7 @@
   {
     "id": "12005a2662",
     "title": "API Best Practices: Webhooks, Deprecation, and Design",
-    "url": "https://zapier.com/engineering/api-best-practices",
+    "url": "https://zapier.com/engineering/api-best-practices/",
     "company": "",
     "section": "interview",
     "topic": "Designing Large-Scale Systems"
@@ -6627,7 +6627,7 @@
   {
     "id": "6d342e7e39",
     "title": "Monzo: How Peer-To-Peer Payments Work",
-    "url": "https://monzo.com/blog/2018/04/05/how-monzo-to-monzo-payments-work",
+    "url": "https://monzo.com/blog/2018/04/05/how-monzo-to-monzo-payments-work/",
     "company": "",
     "section": "interview",
     "topic": "\"What Happens When... and How\" Questions"
@@ -6635,7 +6635,7 @@
   {
     "id": "05497bc555",
     "title": "Transit and Peering: How Your Requests Reach GitHub",
-    "url": "https://githubengineering.com/transit-and-peering-how-your-requests-reach-github",
+    "url": "https://githubengineering.com/transit-and-peering-how-your-requests-reach-github/",
     "company": "",
     "section": "interview",
     "topic": "\"What Happens When... and How\" Questions"
@@ -6643,7 +6643,7 @@
   {
     "id": "43bc4b6580",
     "title": "How Spotify Streams Music",
-    "url": "https://labs.spotify.com/2018/08/31/smoother-streaming-with-bbr",
+    "url": "https://labs.spotify.com/2018/08/31/smoother-streaming-with-bbr/",
     "company": "",
     "section": "interview",
     "topic": "\"What Happens When... and How\" Questions"
@@ -6707,7 +6707,7 @@
   {
     "id": "06065bf57d",
     "title": "Lessons Learned from Scaling a Product Team at Intercom",
-    "url": "https://blog.intercom.com/how-we-build-software",
+    "url": "https://blog.intercom.com/how-we-build-software/",
     "company": "Intercom",
     "section": "organization"
   },
@@ -6770,14 +6770,14 @@
   {
     "id": "74f431f408",
     "title": "Approach Engineering at Vinted",
-    "url": "http://engineering.vinted.com/2018/09/04/how-we-approach-engineering-at-vinted",
+    "url": "http://engineering.vinted.com/2018/09/04/how-we-approach-engineering-at-vinted/",
     "company": "Vinted",
     "section": "organization"
   },
   {
     "id": "c2e8e952b2",
     "title": "Using Metrics to Improve the Development Process (and Coach People) at Indeed",
-    "url": "https://engineering.indeedblog.com/blog/2018/10/using-metrics-to-improve-the-development-process-and-coach-people",
+    "url": "https://engineering.indeedblog.com/blog/2018/10/using-metrics-to-improve-the-development-process-and-coach-people/",
     "company": "Indeed",
     "section": "organization"
   },
@@ -6791,7 +6791,7 @@
   {
     "id": "fae0ee5c10",
     "title": "RACI (Responsible, Accountable, Consulted, Informed) at Etsy",
-    "url": "https://codeascraft.com/2018/01/04/selecting-a-cloud-provider",
+    "url": "https://codeascraft.com/2018/01/04/selecting-a-cloud-provider/",
     "company": "Etsy",
     "section": "organization"
   },
@@ -6812,7 +6812,7 @@
   {
     "id": "cb9f916be7",
     "title": "Distributed Responsibility at Asana",
-    "url": "https://blog.asana.com/2017/12/distributed-responsibility-engineering-manager",
+    "url": "https://blog.asana.com/2017/12/distributed-responsibility-engineering-manager/",
     "company": "Asana",
     "section": "organization"
   },
@@ -6833,7 +6833,7 @@
   {
     "id": "8f8a81e5ea",
     "title": "Tech Migrations at Spotify",
-    "url": "https://engineering.atspotify.com/2020/06/25/tech-migrations-the-spotify-way",
+    "url": "https://engineering.atspotify.com/2020/06/25/tech-migrations-the-spotify-way/",
     "company": "Spotify",
     "section": "organization"
   },
@@ -6847,7 +6847,7 @@
   {
     "id": "60a92e9aff",
     "title": "Agile Code Base at eBay",
-    "url": "https://tech.ebayinc.com/engineering/how-creating-an-agile-code-base-helped-ebay-pivot-for-apple-silicon",
+    "url": "https://tech.ebayinc.com/engineering/how-creating-an-agile-code-base-helped-ebay-pivot-for-apple-silicon/",
     "company": "eBay",
     "section": "organization"
   },
@@ -6891,7 +6891,7 @@
   {
     "id": "4c31dc3e02",
     "title": "Code Review at LINE",
-    "url": "https://engineering.linecorp.com/en/blog/effective-code-review",
+    "url": "https://engineering.linecorp.com/en/blog/effective-code-review/",
     "company": "LINE",
     "section": "organization",
     "topic": "Code Review"
@@ -6923,7 +6923,7 @@
   {
     "id": "8f8284c160",
     "title": "Code Review at Netlify",
-    "url": "https://www.netlify.com/blog/2020/03/05/feedback-ladders-how-we-encode-code-reviews-at-netlify",
+    "url": "https://www.netlify.com/blog/2020/03/05/feedback-ladders-how-we-encode-code-reviews-at-netlify/",
     "company": "Netlify",
     "section": "organization",
     "topic": "Code Review"
@@ -7001,7 +7001,7 @@
   {
     "id": "432c19a934",
     "title": "Performance Optimization for the Greater China Region at Salesforce - Jeff Cheng, Enterprise Architect at Salesforce",
-    "url": "https://www.salesforce.com/video/1757880",
+    "url": "https://www.salesforce.com/video/1757880/",
     "company": "Salesforce",
     "section": "talk"
   },
@@ -7022,7 +7022,7 @@
   {
     "id": "eef0b2e94f",
     "title": "Solving Large-scale Data Center and Cloud Interconnection Problems -  Ihab Tarazi, CTO at Equinix",
-    "url": "https://atscaleconference.com/videos/solving-large-scale-data-center-and-cloud-interconnection-problems",
+    "url": "https://atscaleconference.com/videos/solving-large-scale-data-center-and-cloud-interconnection-problems/",
     "company": "Equinix",
     "section": "talk"
   },
@@ -7036,7 +7036,7 @@
   {
     "id": "38917cb28b",
     "title": "Scaling with Performance at Facebook - Bill Jia, VP of Infrastructure at Facebook",
-    "url": "https://atscaleconference.com/videos/performance-scale-2018-opening-remarks",
+    "url": "https://atscaleconference.com/videos/performance-scale-2018-opening-remarks/",
     "company": "Facebook",
     "section": "talk"
   },
@@ -7071,7 +7071,7 @@
   {
     "id": "2e4c660438",
     "title": "Scaling Real-time Infrastructure at Alibaba for Global Shopping Holiday - Xiaowei Jiang, Senior Director at Alibaba",
-    "url": "https://atscaleconference.com/videos/scaling-alibabas-real-time-infrastructure-for-global-shopping-holiday",
+    "url": "https://atscaleconference.com/videos/scaling-alibabas-real-time-infrastructure-for-global-shopping-holiday/",
     "company": "Alibaba",
     "section": "talk"
   },
