@@ -133,9 +133,9 @@
     "section": "principle"
   },
   {
-    "id": "67d62c51ad",
+    "id": "821bb4ddee",
     "title": "Data Access for Highly-Scalable Solutions: Using SQL, NoSQL, and Polyglot Persistence",
-    "url": "https://docs.microsoft.com/en-us/previous-versions/msp-n-p/dn271399(v=pandp.10",
+    "url": "https://docs.microsoft.com/en-us/previous-versions/msp-n-p/dn271399(v=pandp.10)",
     "company": "",
     "section": "principle"
   },
@@ -2862,9 +2862,9 @@
     "topic": "Relational Databases"
   },
   {
-    "id": "edc9ef30d9",
+    "id": "553b5329f7",
     "title": "Sharding",
-    "url": "https://quabase.sei.cmu.edu/mediawiki/index.php/Shard_data_set_across_multiple_servers_(Range-based",
+    "url": "https://quabase.sei.cmu.edu/mediawiki/index.php/Shard_data_set_across_multiple_servers_(Range-based)",
     "company": "",
     "section": "scalability",
     "topic": "Relational Databases"
