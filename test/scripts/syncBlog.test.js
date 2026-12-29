@@ -50,4 +50,30 @@ describe('parseFeed', () => {
   it('returns an empty list for a malformed feed', () => {
     expect(parseFeed('<html>nope</html>', 2026)).toEqual([]);
   });
+
+  it('keeps CDATA literal, and tolerates tag attributes', () => {
+    const xml = feed(
+      '<item><title type="html"><![CDATA[Fish &amp; Chips]]></title><link>https://a.dev/c</link>' +
+        '<description>Case study by Acme</description><pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate></item>',
+    );
+    expect(parseFeed(xml, 2026)[0].title).toBe('Fish &amp; Chips');
+  });
+
+  it('survives out-of-range entities', () => {
+    const [post] = parseFeed(feed(item('Bad &#99999999; entity', 'https://a.dev/e', 'Mon, 03 Aug 2026 00:00:00 GMT')), 2026);
+    expect(post.title).toBe('Bad &#99999999; entity');
+  });
+
+  it('falls back to Unknown when the description is not "Case study by"', () => {
+    const xml = feed(
+      '<item><title>T</title><link>https://a.dev/u</link><description>Something else entirely</description>' +
+        '<pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate></item>',
+    );
+    expect(parseFeed(xml, 2026)[0].company).toBe('Unknown');
+  });
+
+  it('uses the UTC year at the boundary', () => {
+    const posts = parseFeed(feed(item('Edge', 'https://a.dev/y', '2026-12-31T23:30:00-05:00')), 2026);
+    expect(posts).toEqual([]);
+  });
 });

@@ -5,22 +5,27 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const FEED_URL = 'https://frontendcs.com/rss.xml';
-export const YEAR = 2026;
+export const YEAR = Number(process.env.BLOG_YEAR) || 2026;
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 
-const decode = (s) =>
-  s
-    .replace(/^<!\[CDATA\[([\s\S]*?)\]\]>$/, '$1')
-    .replace(/&(?:#(\d+)|#x([0-9a-f]+)|(\w+));/gi, (m, dec, hex, name) => {
-      if (dec) return String.fromCodePoint(Number(dec));
-      if (hex) return String.fromCodePoint(parseInt(hex, 16));
-      return ENTITIES[name] ?? m;
-    })
-    .trim();
+const codePoint = (n, fallback) => (Number.isInteger(n) && n >= 0 && n <= 0x10ffff ? String.fromCodePoint(n) : fallback);
+
+const decodeEntities = (s) =>
+  s.replace(/&(?:#(\d+)|#x([0-9a-f]+)|(\w+));/gi, (m, dec, hex, name) => {
+    if (dec) return codePoint(Number(dec), m);
+    if (hex) return codePoint(parseInt(hex, 16), m);
+    return ENTITIES[name] ?? m;
+  });
+
+// A CDATA body is literal text, so only plain text gets its entities decoded.
+const decode = (s) => {
+  const cdata = s.trim().match(/^<!\[CDATA\[([\s\S]*?)\]\]>$/);
+  return (cdata ? cdata[1] : decodeEntities(s)).trim();
+};
 
 const field = (block, tag) => {
-  const m = block.match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`));
+  const m = block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`));
   return m ? decode(m[1]) : '';
 };
 
@@ -30,6 +35,11 @@ const isHttps = (url) => {
   } catch {
     return false;
   }
+};
+
+const companyOf = (description) => {
+  const m = description.match(/^Case study by\s+(.{1,60})$/i);
+  return m ? m[1] : 'Unknown';
 };
 
 /** Turns the feed XML into the posts for `year`, newest first, de-duplicated by URL. */
@@ -47,7 +57,7 @@ export function parseFeed(xml, year = YEAR) {
       id: createHash('sha1').update(url).digest('hex').slice(0, 10),
       title,
       url,
-      company: field(block, 'description').replace(/^Case study by\s+/i, '') || 'Unknown',
+      company: companyOf(field(block, 'description')),
       published: date.toISOString().slice(0, 10),
     });
   }

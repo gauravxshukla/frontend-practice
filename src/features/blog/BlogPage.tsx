@@ -12,7 +12,8 @@ export default function BlogPage() {
   const [query, setQuery] = useState('');
   const [company, setCompany] = useState('all');
   const { read, markRead } = useReadPosts();
-  const groups = useMemo(() => groupByMonth(filterPosts(blogPosts, { query, company })), [query, company]);
+  const filtered = useMemo(() => filterPosts(blogPosts, { query, company }), [query, company]);
+  const groups = useMemo(() => groupByMonth(filtered), [filtered]);
 
   return (
     <div className="page">
@@ -40,10 +41,11 @@ export default function BlogPage() {
           ))}
         </Select>
       </div>
+      <p className="sr-only" role="status">
+        {filtered.length ? `${filtered.length} posts` : 'No posts match'}
+      </p>
       {groups.length === 0 ? (
-        <p className="muted" role="status">
-          No posts match.
-        </p>
+        <p className="muted">No posts match.</p>
       ) : (
         groups.map((g) => (
           <section key={g.label} className="blog-month" aria-label={g.label}>

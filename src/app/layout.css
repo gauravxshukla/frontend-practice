@@ -2240,5 +2240,6 @@ body.is-resizing-rows iframe {
   overflow: visible;
   text-overflow: clip;
   white-space: normal;
+  overflow-wrap: anywhere;
   line-height: 1.35;
 }

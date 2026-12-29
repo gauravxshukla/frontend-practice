@@ -16,9 +16,11 @@ export default defineConfig({
         name: 'Frontend Practice',
         short_name: 'FE Practice',
         description: 'Frontend interview practice and a 2026 engineering blog reading list.',
+        id: base,
         start_url: base,
         scope: base,
         display: 'standalone',
+        // Same value as --accent in src/index.css (colour tokens can't be read here).
         theme_color: '#5e6ad2',
         background_color: '#5e6ad2',
         icons: [
