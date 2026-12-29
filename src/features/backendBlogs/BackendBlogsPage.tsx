@@ -21,7 +21,7 @@ export default function BackendBlogsPage() {
 
 function SectionPosts({ section }: { section: string }) {
   const navigate = useNavigate();
-  const label = backendSections.find((s) => s.id === section)?.label ?? section;
+  const label = backendSections.find((s) => s.id === section)?.label;
   const posts = useMemo(() => postsOfSection(backendPosts, section), [section]);
   const [query, setQuery] = useState('');
   useEffect(() => {

@@ -170,8 +170,9 @@ export default function Sidebar({
   const progress = useProgress();
   const [openIds, setOpenIds] = usePersistentState<string[]>('fp:sidebar:open', ['questions']);
   const location = locate(pathname);
-  const onBlog = parseRoute(pathname).kind === 'blog';
-  const onBackendBlogs = parseRoute(pathname).kind === 'backend-blogs';
+  const routeKind = parseRoute(pathname).kind;
+  const onBlog = routeKind === 'blog';
+  const onBackendBlogs = routeKind === 'backend-blogs';
 
   // Collapsed rail: hovering a section peeks at it; clicking (or the keyboard) pins it open.
   const hover = useHoverIntent<SectionId>();

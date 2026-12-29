@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import { ExternalLink } from 'lucide-react';
 import type { BlogPost } from '../../lib/content/blog';
 
@@ -9,7 +10,7 @@ interface BlogRowProps {
   onOpen: (id: string) => void;
 }
 
-export default function BlogRow({ post, read, onOpen }: BlogRowProps) {
+function BlogRow({ post, read, onOpen }: BlogRowProps) {
   return (
     <a
       href={post.url}
@@ -28,3 +29,5 @@ export default function BlogRow({ post, read, onOpen }: BlogRowProps) {
     </a>
   );
 }
+
+export default memo(BlogRow);
