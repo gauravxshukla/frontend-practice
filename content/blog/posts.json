@@ -1,0 +1,415 @@
+[
+  {
+    "id": "c319cd03f2",
+    "title": "Keeping events from getting lost to ad blockers",
+    "url": "https://blog.sentry.io/sentry-tunnel-ad-blockers/",
+    "company": "Sentry",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "1fee0829e3",
+    "title": "Shipping WebMCP tools in storefronts and Checkout",
+    "url": "https://shopify.engineering/webmcp",
+    "company": "Shopify",
+    "published": "2026-12-01"
+  },
+  {
+    "id": "44850ac5c4",
+    "title": "How we moved our frontend off Firestore and built Lovable Realtime",
+    "url": "https://lovable.dev/blog/lovable-realtime-service",
+    "company": "Lovable",
+    "published": "2026-11-10"
+  },
+  {
+    "id": "c395023588",
+    "title": "The observability UI as we know it is dead. So what comes next?",
+    "url": "https://clickhouse.com/blog/observability-ui-is-dead-whats-next",
+    "company": "ClickHouse",
+    "published": "2026-11-09"
+  },
+  {
+    "id": "cbd74cea07",
+    "title": "Reviewing UI changes on a budget",
+    "url": "https://heyditto.ai/blog/reviewing-ui-changes-on-a-budget",
+    "company": "Ditto",
+    "published": "2026-11-05"
+  },
+  {
+    "id": "f6a0dfb39d",
+    "title": "From a screen recording to a chat rewrite",
+    "url": "https://heyditto.ai/blog/from-a-screen-recording-to-a-chat-rewrite",
+    "company": "Ditto",
+    "published": "2026-11-03"
+  },
+  {
+    "id": "52da28ab18",
+    "title": "Lighthouse 13.6: how we made PageSpeed Insights more accurate for Framer sites",
+    "url": "https://www.framer.com/blog/lighthouse-13-6/",
+    "company": "Framer",
+    "published": "2026-11-03"
+  },
+  {
+    "id": "31680e199d",
+    "title": "Scrolling is All You Need: Building a Swipeable Sheet",
+    "url": "https://react-aria.adobe.com/blog/sheet",
+    "company": "Adobe",
+    "published": "2026-10-08"
+  },
+  {
+    "id": "5aeb6a58c6",
+    "title": "Build-Time Wasm Module Splitting: Ship More Features Without Growing Your Startup Bundle",
+    "url": "https://blog.developer.adobe.com/en/publish/2026/10/build-time-wasm-module-splitting-ship-more-features-without-growing-your-startup-bundle",
+    "company": "Adobe",
+    "published": "2026-10-01"
+  },
+  {
+    "id": "3a23bd803d",
+    "title": "Improving site performance by shipping more CSS",
+    "url": "https://blog.github.com/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css/",
+    "company": "GitHub",
+    "published": "2026-09-25"
+  },
+  {
+    "id": "2c46d69696",
+    "title": "Rendering huge pull requests in the GitHub Copilot app",
+    "url": "https://blog.github.com/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/",
+    "company": "GitHub",
+    "published": "2026-09-23"
+  },
+  {
+    "id": "cc0d7198b3",
+    "title": "Giving AI agents design system context from the terminal: what we learned building a CLI",
+    "url": "https://www.atlassian.com/blog/ai-at-work/giving-ai-agents-design-system-context-from-the-terminal-what-we-learned-building-a-cli",
+    "company": "Atlassian",
+    "published": "2026-09-16"
+  },
+  {
+    "id": "ad6e2c5734",
+    "title": "Styling Linear for the future with StyleX",
+    "url": "https://linear.app/now/styling-linear-for-the-future-stylex",
+    "company": "Linear",
+    "published": "2026-08-26"
+  },
+  {
+    "id": "d95fd9e0fb",
+    "title": "How we migrated lovable.dev away from Next.js and turned it into another Lovable app",
+    "url": "https://lovable.dev/blog/how-we-migrated-lovable-dev-away-from-nextjs",
+    "company": "Lovable",
+    "published": "2026-08-18"
+  },
+  {
+    "id": "968bc35b0d",
+    "title": "Building a real-time PWA on Atlassian’s own stack",
+    "url": "https://www.atlassian.com/blog/how-we-build/building-real-time-pwa-atlassians-own-stack",
+    "company": "Atlassian",
+    "published": "2026-08-06"
+  },
+  {
+    "id": "9eb8df6c49",
+    "title": "How we achieved independent deployments in a micro-frontend architecture",
+    "url": "https://blog.allegro.tech/2026/08/how-we-achieved-independent-deployments-in-a-micro-frontend-architecture.html",
+    "company": "Allegro",
+    "published": "2026-08-03"
+  },
+  {
+    "id": "d79e93eafc",
+    "title": "Selecting the unselectable, how we rebuilt block selection in Framer’s rich-text editor",
+    "url": "https://www.framer.com/blog/selecting-the-unselectable/",
+    "company": "Framer",
+    "published": "2026-07-21"
+  },
+  {
+    "id": "d436f4ca40",
+    "title": "Upgrading Checkout Blocks app to Polaris web components",
+    "url": "https://shopify.engineering/upgrading-checkout-blocks-app-to-polaris-web-components",
+    "company": "Shopify",
+    "published": "2026-07-16"
+  },
+  {
+    "id": "740820229d",
+    "title": "Building an LLM safe design system",
+    "url": "https://polar.sh/blog/orbit-llm-safe-design-system",
+    "company": "Polar",
+    "published": "2026-06-16"
+  },
+  {
+    "id": "a4de0b9259",
+    "title": "Atlassian’s DESIGN.md is here: what we learned testing portable design context in practice",
+    "url": "https://www.atlassian.com/blog/how-we-build/atlassians-design-md-is-here-what-we-learned-testing-portable-design-context-in-practice",
+    "company": "Atlassian",
+    "published": "2026-06-15"
+  },
+  {
+    "id": "2db85e435c",
+    "title": "How we cut build times by two-thirds by deleting our CMS",
+    "url": "https://blog.sentry.io/cut-build-times-delete-cms/",
+    "company": "Sentry",
+    "published": "2026-05-28"
+  },
+  {
+    "id": "84bd0b1529",
+    "title": "Optimizing Our Build Times by Migrating from Webpack to Rspack",
+    "url": "https://engineeringblog.yelp.com/2026/05/optimizing-our-build-times-by-migrating-from-webpack-to-rspack.html",
+    "company": "Yelp",
+    "published": "2026-05-20"
+  },
+  {
+    "id": "5abfedf1f0",
+    "title": "600+ million people write right-to-left: 2 fixes your app needs",
+    "url": "https://evilmartians.com/chronicles/600-million-people-write-right-to-left-2-fixes-your-app-needs",
+    "company": "Evil Martians",
+    "published": "2026-05-18"
+  },
+  {
+    "id": "1da8082f2d",
+    "title": "From latency to instant: Modernizing GitHub Issues navigation performance",
+    "url": "https://blog.github.com/engineering/architecture-optimization/from-latency-to-instant-modernizing-github-issues-navigation-performance/",
+    "company": "GitHub",
+    "published": "2026-05-14"
+  },
+  {
+    "id": "1639bede49",
+    "title": "From React to native web with nanotags: a migration that saved 100 KB",
+    "url": "https://evilmartians.com/chronicles/from-react-to-native-web-with-nanotags-a-migration-that-saved-100kb",
+    "company": "Evil Martians",
+    "published": "2026-05-06"
+  },
+  {
+    "id": "410a763612",
+    "title": "Delivering a dynamic hexagonal world map in just 10kb",
+    "url": "https://calibreapp.com/blog/building-our-beloved-hex-map",
+    "company": "Calibre",
+    "published": "2026-04-22"
+  },
+  {
+    "id": "aed2f95b6e",
+    "title": "How Yelp Keeps Server-Driven UI Consistent Across Four Platforms",
+    "url": "https://engineeringblog.yelp.com/2026/04/keeping-server-driven-ui-consistent-across-platforms.html",
+    "company": "Yelp",
+    "published": "2026-04-22"
+  },
+  {
+    "id": "6c56c083f7",
+    "title": "Making your site visible to LLMs: 6 techniques that work, 8 that don't",
+    "url": "https://evilmartians.com/chronicles/how-to-make-your-website-visible-to-llms",
+    "company": "Evil Martians",
+    "published": "2026-04-15"
+  },
+  {
+    "id": "59b6fe69aa",
+    "title": "Rovo Dev in Frontend Platform Engineering – AI for small tasks, AI for big tasks",
+    "url": "https://www.atlassian.com/blog/development/rovo-dev-frontend-platform-engineering",
+    "company": "Atlassian",
+    "published": "2026-04-15"
+  },
+  {
+    "id": "48de920468",
+    "title": "Streaming Server-Side Rendering in Confluence",
+    "url": "https://www.atlassian.com/blog/how-we-build/streaming-server-side-rendering-in-confluence",
+    "company": "Atlassian",
+    "published": "2026-04-15"
+  },
+  {
+    "id": "3ef9f90f4f",
+    "title": "Supporting passkeys to create a secure and seamless login experience",
+    "url": "https://careersatdoordash.com/blog/doordash-supporting-passkeys-to-create-a-secure-and-seamless-login-experience/",
+    "company": "DoorDash",
+    "published": "2026-04-15"
+  },
+  {
+    "id": "70b6929e10",
+    "title": "Under the hood of MDN's new frontend",
+    "url": "https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/",
+    "company": "MDN",
+    "published": "2026-04-08"
+  },
+  {
+    "id": "6849b70143",
+    "title": "You can't cancel a JavaScript promise (except sometimes you can)",
+    "url": "https://www.inngest.com/blog/hanging-promises-for-control-flow",
+    "company": "Inngest",
+    "published": "2026-04-07"
+  },
+  {
+    "id": "0f7c0dd55a",
+    "title": "Creating with Rovo: How We Built a Collaborative AI Canvas",
+    "url": "https://www.atlassian.com/blog/how-we-build/rovo-creation-canvas",
+    "company": "Atlassian",
+    "published": "2026-04-06"
+  },
+  {
+    "id": "b1ae3e5f22",
+    "title": "Moving Railway's Frontend Off Next.js",
+    "url": "https://blog.railway.com/p/moving-railways-frontend-off-nextjs",
+    "company": "Railway",
+    "published": "2026-04-03"
+  },
+  {
+    "id": "3727a77722",
+    "title": "The uphill climb of making diff lines performant",
+    "url": "https://blog.github.com/engineering/architecture-optimization/the-uphill-climb-of-making-diff-lines-performant/",
+    "company": "GitHub",
+    "published": "2026-04-03"
+  },
+  {
+    "id": "88b6087f4e",
+    "title": "Squarespace & Web Standards: How We Helped Bring HTML Video & Audio Lazy Loading to Today’s Browsers",
+    "url": "https://engineering.squarespace.com/blog/2026/squarespace-and-web-standards-how-we-helped-bring-html-video-and-audio-lazy-loading-to-todays-browsers",
+    "company": "Squarespace",
+    "published": "2026-03-30"
+  },
+  {
+    "id": "c5787618fa",
+    "title": "How we use Abstract Syntax Trees (ASTs) to turn Workflows code into visual diagrams",
+    "url": "https://blog.cloudflare.com/workflow-diagrams/",
+    "company": "Cloudflare",
+    "published": "2026-03-27"
+  },
+  {
+    "id": "79be72f300",
+    "title": "From a long list to a clear signal: baseline-driven accessibility reporting",
+    "url": "https://tech.trivago.com/post/2026-03-13-from-a-long-list-to-a-clear-signal-baseline-driven-accessibility-reporting",
+    "company": "Trivago",
+    "published": "2026-03-13"
+  },
+  {
+    "id": "442749561f",
+    "title": "Typescript For Apps Vs Typescript For SDKs",
+    "url": "https://www.inngest.com/blog/typescript-types-as-api",
+    "company": "Inngest",
+    "published": "2026-03-13"
+  },
+  {
+    "id": "0f06a32e30",
+    "title": "How we Rewrote 130K Lines from React to Svelte in Two Weeks",
+    "url": "https://strawberrybrowser.com/blog/react-to-svelte",
+    "company": "Strawberry",
+    "published": "2026-03-09"
+  },
+  {
+    "id": "540a484cd1",
+    "title": "Seven Years to TypeScript: Migrating 11,000 Files at Patreon",
+    "url": "https://www.patreon.com/posts/seven-years-to-typescript-152144830",
+    "company": "Patreon",
+    "published": "2026-03-03"
+  },
+  {
+    "id": "6f55f78ceb",
+    "title": "How we rebuilt Next.js with AI in one week",
+    "url": "https://blog.cloudflare.com/vinext/",
+    "company": "Cloudflare",
+    "published": "2026-02-24"
+  },
+  {
+    "id": "bc329ef0e9",
+    "title": "Battle-testing Lynx at Allegro",
+    "url": "https://blog.allegro.tech/2026/02/battle-testing-lynx-js-at-allegro.html",
+    "company": "Allegro",
+    "published": "2026-02-05"
+  },
+  {
+    "id": "a7f99437fa",
+    "title": "I design with Claude more than Figma now",
+    "url": "https://blog.janestreet.com/i-design-with-claude-code-more-than-figma-now-index/",
+    "company": "Jane Street",
+    "published": "2026-02-05"
+  },
+  {
+    "id": "2c13af4242",
+    "title": "Reducing local dev time by 83%: Why we migrated off Next.js",
+    "url": "https://www.inngest.com/blog/migrating-off-nextjs-tanstack-start",
+    "company": "Inngest",
+    "published": "2026-01-30"
+  },
+  {
+    "id": "090d4e29a2",
+    "title": "Code Splitting in SolidJS: Lazy Loading Done Right",
+    "url": "https://heyditto.ai/blog/code-splitting-in-solidjs-lazy-loading-done-right",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "699e827d81",
+    "title": "Dead Code Cleanup with Knip",
+    "url": "https://heyditto.ai/blog/dead-code-cleanup-with-knip",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "87dfbbb570",
+    "title": "Finding and Fixing Blocking Queries",
+    "url": "https://heyditto.ai/blog/finding-and-fixing-blocking-queries",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "7588af21cd",
+    "title": "How We Measured Our SolidJS Performance Gains",
+    "url": "https://heyditto.ai/blog/how-we-measured-solidjs-performance-gains",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "6447b9663f",
+    "title": "Mobile PWA Gotchas: Safe Areas, Cameras, and Platform Quirks",
+    "url": "https://heyditto.ai/blog/ios-pwa-gotchas-safe-areas-and-cameras",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "6d0fe50dcf",
+    "title": "Offline-First with Solid-Query and IndexedDB",
+    "url": "https://heyditto.ai/blog/offline-first-with-solid-query-and-indexeddb",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "42e59382d3",
+    "title": "Reverse-Engineering ChatGPT's Scroll Behavior",
+    "url": "https://heyditto.ai/blog/reverse-engineering-chatgpt-scroll-behavior",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "bcac098f18",
+    "title": "Skeleton Loading States That Don't Suck",
+    "url": "https://heyditto.ai/blog/skeleton-loading-states-that-dont-suck",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "9cd664b546",
+    "title": "SolidJS Anti-Patterns We Learned the Hard Way",
+    "url": "https://heyditto.ai/blog/solidjs-anti-patterns-we-learned-the-hard-way",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "1b9dbd5bde",
+    "title": "SolidJS Three Weeks Later: What We Learned",
+    "url": "https://heyditto.ai/blog/solidjs-three-weeks-later-what-we-learned",
+    "company": "Ditto",
+    "published": "2026-01-29"
+  },
+  {
+    "id": "79b2790a18",
+    "title": "How The New York Times is scaling Unit Test Coverage using AI Tools",
+    "url": "https://open.nytimes.com/how-the-new-york-times-is-scaling-unit-test-coverage-using-ai-tools-fa796bf9b8d2",
+    "company": "The New York Times",
+    "published": "2026-01-13"
+  },
+  {
+    "id": "3629182943",
+    "title": "CSS at Scale With StyleX",
+    "url": "https://engineering.fb.com/2026/01/12/web/css-at-scale-with-stylex/",
+    "company": "Meta",
+    "published": "2026-01-12"
+  },
+  {
+    "id": "c0efb0bf2b",
+    "title": "From React to SolidJS: A Migration Story",
+    "url": "https://heyditto.ai/blog/from-react-to-solidjs-a-migration-story",
+    "company": "Ditto",
+    "published": "2026-01-08"
+  }
+]

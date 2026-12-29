@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { questions, questionTree, type QuestionGroup } from '../../src/lib/content/catalog';
-import { groupUrl, legacyRedirect, notesUrl, parseRoute, questionUrl, quizUrl } from '../../src/lib/routes';
+import { blogUrl, groupUrl, legacyRedirect, notesUrl, parseRoute, questionUrl, quizUrl } from '../../src/lib/routes';
 
 const allGroups = (groups: QuestionGroup[]): QuestionGroup[] => groups.flatMap((g) => [g, ...allGroups(g.children)]);
 const q = (slug: string) => questions.find((x) => x.slug === slug)!;
@@ -53,5 +53,10 @@ describe('routes', () => {
     expect(legacyRedirect('/topics/js')).toBe('/js');
     expect(legacyRedirect('/q/does/not/exist')).toBeNull();
     expect(legacyRedirect('/dsa/two-sum')).toBeNull();
+  });
+
+  it('routes /blog', () => {
+    expect(blogUrl()).toBe('/blog');
+    expect(parseRoute(blogUrl())).toEqual({ kind: 'blog' });
   });
 });

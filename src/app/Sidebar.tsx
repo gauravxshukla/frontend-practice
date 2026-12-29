@@ -14,11 +14,12 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { questionsIn, questionTree, type QuestionGroup } from '../lib/content/catalog';
+import { blogPosts } from '../lib/content/blog';
 import { noteSections, notes } from '../lib/content/notes';
 import { quizDecks } from '../lib/content/quiz';
 import { SECTION_ICONS, TRACK_ICONS } from '../lib/icons';
 import { useProgress } from '../lib/progress';
-import { groupUrl, notesUrl, parseRoute, quizUrl } from '../lib/routes';
+import { blogUrl, groupUrl, notesUrl, parseRoute, quizUrl } from '../lib/routes';
 import { ariaKeysFor, keysFor } from '../lib/shortcuts';
 import { useTheme, type ThemeMode } from '../lib/theme';
 import { useHoverIntent } from '../lib/useHoverIntent';
@@ -336,6 +337,16 @@ export default function Sidebar({
             <Icon size={20} />
           </button>
         ))}
+        <Link
+          to={blogUrl()}
+          className={`icon-btn rail-btn${pathname === blogUrl() ? ' active' : ''}`}
+          aria-label="Blog"
+          aria-current={pathname === blogUrl() ? 'page' : undefined}
+          data-tooltip="Blog"
+          data-tooltip-side="right"
+        >
+          <SECTION_ICONS.blog size={20} />
+        </Link>
         <button
           type="button"
           className="icon-btn rail-btn"
@@ -445,6 +456,16 @@ export default function Sidebar({
             />
           ))}
         </AccordionGroup>
+
+        <div className="nav-leaf-row" style={{ '--depth': 0 } as CSSProperties}>
+          <TopicLink
+            to={blogUrl()}
+            label="Blog"
+            icon={SECTION_ICONS.blog}
+            active={pathname === blogUrl()}
+            meta={<span className="nav-count">{blogPosts.length}</span>}
+          />
+        </div>
       </nav>
 
       <div className="sidebar-footer">

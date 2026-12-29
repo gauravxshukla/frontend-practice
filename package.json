@@ -11,7 +11,8 @@
     "validate": "node scripts/validate-content.mjs",
     "test:solutions": "vitest run",
     "verify": "npm run validate && npm run test:solutions",
-    "audit:responsive": "node scripts/audit-responsive.mjs"
+    "audit:responsive": "node scripts/audit-responsive.mjs",
+    "blog:sync": "node scripts/sync-blog.mjs"
   },
   "dependencies": {
     "@codemirror/lang-java": "^6.0.2",
