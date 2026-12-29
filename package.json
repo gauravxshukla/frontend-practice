@@ -11,7 +11,9 @@
     "validate": "node scripts/validate-content.mjs",
     "test:solutions": "vitest run",
     "verify": "npm run validate && npm run test:solutions",
-    "audit:responsive": "node scripts/audit-responsive.mjs"
+    "audit:responsive": "node scripts/audit-responsive.mjs",
+    "blog:sync": "node scripts/sync-blog.mjs",
+    "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {
     "@codemirror/lang-java": "^6.0.2",
@@ -33,6 +35,8 @@
     "pyodide": "314.0.7",
     "typescript": "^7.0.2",
     "vite": "^8.3.3",
-    "vitest": "^5.0.3"
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.0.3",
+    "workbox-build": "^7.4.1"
   }
 }

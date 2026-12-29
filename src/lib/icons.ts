@@ -2,6 +2,7 @@ import {
   Atom,
   BookOpen,
   Brain,
+  Newspaper,
   Braces,
   FileCode2,
   House,
@@ -26,6 +27,7 @@ export const SECTION_ICONS = {
   questions: ListChecks,
   quiz: Brain,
   notes: BookOpen,
+  blog: Newspaper,
 } satisfies Record<string, LucideIcon>;
 
 /** Icon for a question: its machine-coding flavour, else its track. */

@@ -2202,3 +2202,44 @@ body.is-resizing-rows iframe {
     background: var(--accent);
   }
 }
+
+/* ---------- Blog (src/features/blog) ---------- */
+.blog-month {
+  margin-top: 20px;
+}
+
+.blog-month-title {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.blog-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.blog-dot.unread {
+  background: var(--accent);
+}
+
+.blog-row.is-read .question-row-title {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* Titles are the content here, so they wrap instead of truncating. */
+.blog-row {
+  padding-block: 10px;
+}
+
+.blog-row .question-row-title {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}

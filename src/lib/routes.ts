@@ -3,7 +3,7 @@ import { findGroup, questions, type Question, type QuestionGroup } from './conte
 // Every app URL is built and parsed here, so links stay guessable and consistent:
 //   /dsa/two-sum · /js/debounce · /react/data-table · /react/like-button/native
 //   /js · /dsa · /machine-coding (tracks) · /dsa/topics/trees · /react · /vanilla (topics)
-//   /quiz/<deck> · /notes/<path>
+//   /quiz/<deck> · /notes/<path> · /blog
 // Question names (the last folder of a question's slug) are unique across the catalog.
 
 type Platform = 'web' | 'native';
@@ -35,6 +35,7 @@ export function groupUrl(groupId: string): string {
 
 export const quizUrl = (deck?: string) => (deck ? `/quiz/${deck}` : '/quiz');
 export const notesUrl = (slug?: string) => (slug ? `/notes/${slug}` : '/notes');
+export const blogUrl = () => '/blog';
 
 export type Route =
   | { kind: 'home' }
@@ -42,6 +43,7 @@ export type Route =
   | { kind: 'question'; question: Question; platform: Platform }
   | { kind: 'quiz'; deck?: string }
   | { kind: 'notes'; slug?: string }
+  | { kind: 'blog' }
   | { kind: 'unknown'; track?: string; name?: string };
 
 /** What a pathname points at (the inverse of the builders above). */
@@ -50,6 +52,7 @@ export function parseRoute(pathname: string): Route {
   if (!parts.length) return { kind: 'home' };
   const [first, ...rest] = parts;
   if (first === 'quiz') return { kind: 'quiz', deck: rest[0] };
+  if (first === 'blog') return { kind: 'blog' };
   if (first === 'notes') return { kind: 'notes', slug: rest.join('/') || undefined };
 
   const groupId = first === 'react' || first === 'vanilla' ? `machine-coding/${first}` : first;

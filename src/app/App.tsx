@@ -5,6 +5,7 @@ import CatalogPage from '../features/catalog/CatalogPage';
 import QuizIndex from '../features/quiz/QuizIndex';
 import QuizDeckPage from '../features/quiz/QuizDeckPage';
 import NotesPage from '../features/notes/NotesPage';
+import BlogPage from '../features/blog/BlogPage';
 import TopicPage from '../features/topic/TopicPage';
 import CommandPalette from '../features/palette/CommandPalette';
 import KeyboardShortcuts from '../features/shortcuts/KeyboardShortcuts';
@@ -16,7 +17,7 @@ import { SECTION_ICONS, TRACK_ICONS } from '../lib/icons';
 import TooltipLayer from '../components/overlay/TooltipLayer';
 import { isTyping } from '../lib/platform';
 import { recordVisit } from '../lib/recent';
-import { legacyRedirect, notesUrl, parseRoute, quizUrl } from '../lib/routes';
+import { blogUrl, legacyRedirect, notesUrl, parseRoute, quizUrl } from '../lib/routes';
 import { keysFor, type ShortcutContext } from '../lib/shortcuts';
 import { setThemeMode } from '../lib/theme';
 import { MOBILE_QUERY, useMediaQuery } from '../lib/useMediaQuery';
@@ -33,7 +34,7 @@ function jumpToItems(actions: PaletteAction[]): PaletteItem[] {
   const tracks = buildIndex().filter((i) => ['t:js', 't:dsa', 't:machine-coding'].includes(i.id));
   return [
     ...tracks.map((t): PaletteAction => ({ ...t, kind: 'action', icon: TRACK_ICONS[t.id.slice(2)] })),
-    ...actions.filter((a) => a.id === 'a:go-quiz' || a.id === 'a:go-notes'),
+    ...actions.filter((a) => a.id === 'a:go-quiz' || a.id === 'a:go-notes' || a.id === 'a:go-blog'),
   ];
 }
 
@@ -145,6 +146,7 @@ function Layout() {
       { id: 'a:go-home', kind: 'action', title: 'Go to Home', keywords: ['dashboard', 'practice'], href: '/', icon: SECTION_ICONS.home },
       { id: 'a:go-quiz', kind: 'action', title: 'Quiz', subtitle: 'Flashcard decks', keywords: ['flashcards'], href: quizUrl(), icon: SECTION_ICONS.quiz },
       { id: 'a:go-notes', kind: 'action', title: 'Notes', subtitle: 'Reference material', keywords: ['reading'], href: notesUrl(), icon: SECTION_ICONS.notes },
+      { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: '2026 engineering posts', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
       {
         id: 'a:toggle-sidebar',
         kind: 'action',
@@ -235,6 +237,7 @@ const router = createBrowserRouter([
       { path: 'quiz', element: <QuizIndex /> },
       { path: 'quiz/:deck', element: <QuizDeckPage /> },
       { path: 'notes/*', element: <NotesPage /> },
+      { path: 'blog', element: <BlogPage /> },
     ],
   },
 ], { basename: import.meta.env.BASE_URL });
