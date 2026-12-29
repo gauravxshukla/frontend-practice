@@ -1,0 +1,60 @@
+{
+  "total": 916,
+  "source": {
+    "repo": "binhnguyennus/awesome-scalability",
+    "ref": "c9ca9f248d4dbbde63a8460188f6324f00f34ddd"
+  },
+  "syncedAt": "2026-12-29",
+  "sections": [
+    {
+      "id": "principle",
+      "label": "Principle",
+      "count": 58
+    },
+    {
+      "id": "scalability",
+      "label": "Scalability",
+      "count": 416
+    },
+    {
+      "id": "availability",
+      "label": "Availability",
+      "count": 70
+    },
+    {
+      "id": "stability",
+      "label": "Stability",
+      "count": 19
+    },
+    {
+      "id": "performance",
+      "label": "Performance",
+      "count": 78
+    },
+    {
+      "id": "intelligence",
+      "label": "Intelligence",
+      "count": 137
+    },
+    {
+      "id": "architecture",
+      "label": "Architecture",
+      "count": 47
+    },
+    {
+      "id": "interview",
+      "label": "Interview",
+      "count": 20
+    },
+    {
+      "id": "organization",
+      "label": "Organization",
+      "count": 39
+    },
+    {
+      "id": "talk",
+      "label": "Talk",
+      "count": 32
+    }
+  ]
+}

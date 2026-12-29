@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { questions, questionTree, type QuestionGroup } from '../../src/lib/content/catalog';
-import { blogUrl, groupUrl, legacyRedirect, notesUrl, parseRoute, questionUrl, quizUrl } from '../../src/lib/routes';
+import { backendBlogsUrl, blogUrl, groupUrl, legacyRedirect, notesUrl, parseRoute, questionUrl, quizUrl } from '../../src/lib/routes';
 
 const allGroups = (groups: QuestionGroup[]): QuestionGroup[] => groups.flatMap((g) => [g, ...allGroups(g.children)]);
 const q = (slug: string) => questions.find((x) => x.slug === slug)!;
@@ -53,6 +53,17 @@ describe('routes', () => {
     expect(legacyRedirect('/topics/js')).toBe('/js');
     expect(legacyRedirect('/q/does/not/exist')).toBeNull();
     expect(legacyRedirect('/dsa/two-sum')).toBeNull();
+  });
+
+  it('routes /backend-blogs', () => {
+    expect(backendBlogsUrl()).toBe('/backend-blogs');
+    expect(backendBlogsUrl('scalability')).toBe('/backend-blogs/scalability');
+    expect(parseRoute('/backend-blogs')).toEqual({ kind: 'backend-blogs', section: undefined });
+    expect(parseRoute('/backend-blogs/x')).toEqual({ kind: 'backend-blogs', section: 'x' });
+    expect(parseRoute('/backend-blogs/x/')).toEqual({ kind: 'backend-blogs', section: 'x' });
+    expect(parseRoute('/backend-blogs/x/y')).toEqual({ kind: 'backend-blogs', section: 'x' });
+    expect(parseRoute('/backend-blogs/a.b')).toEqual({ kind: 'backend-blogs', section: undefined });
+    expect(parseRoute('/backend-blogs/Bad_Section')).toEqual({ kind: 'backend-blogs', section: undefined });
   });
 
   it('routes /blog', () => {

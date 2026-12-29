@@ -13,6 +13,7 @@
     "verify": "npm run validate && npm run test:solutions",
     "audit:responsive": "node scripts/audit-responsive.mjs",
     "blog:sync": "node scripts/sync-blog.mjs",
+    "backend-blogs:sync": "node scripts/sync-backend-blogs.mjs",
     "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {

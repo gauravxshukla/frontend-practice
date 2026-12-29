@@ -14,12 +14,13 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { questionsIn, questionTree, type QuestionGroup } from '../lib/content/catalog';
+import { backendBlogsTotal } from '../lib/content/backendBlogsSummary';
 import { blogTotal } from '../lib/content/blogSummary';
 import { noteSections, notes } from '../lib/content/notes';
 import { quizDecks } from '../lib/content/quiz';
 import { SECTION_ICONS, TRACK_ICONS } from '../lib/icons';
 import { useProgress } from '../lib/progress';
-import { blogUrl, groupUrl, notesUrl, parseRoute, quizUrl } from '../lib/routes';
+import { backendBlogsUrl, blogUrl, groupUrl, notesUrl, parseRoute, quizUrl } from '../lib/routes';
 import { ariaKeysFor, keysFor } from '../lib/shortcuts';
 import { useTheme, type ThemeMode } from '../lib/theme';
 import { useHoverIntent } from '../lib/useHoverIntent';
@@ -169,7 +170,9 @@ export default function Sidebar({
   const progress = useProgress();
   const [openIds, setOpenIds] = usePersistentState<string[]>('fp:sidebar:open', ['questions']);
   const location = locate(pathname);
-  const onBlog = parseRoute(pathname).kind === 'blog';
+  const routeKind = parseRoute(pathname).kind;
+  const onBlog = routeKind === 'blog';
+  const onBackendBlogs = routeKind === 'backend-blogs';
 
   // Collapsed rail: hovering a section peeks at it; clicking (or the keyboard) pins it open.
   const hover = useHoverIntent<SectionId>();
@@ -348,6 +351,16 @@ export default function Sidebar({
         >
           <SECTION_ICONS.blog size={20} />
         </Link>
+        <Link
+          to={backendBlogsUrl()}
+          className={`icon-btn rail-btn${onBackendBlogs ? ' active' : ''}`}
+          aria-label="Backend Blogs"
+          aria-current={onBackendBlogs ? 'page' : undefined}
+          data-tooltip="Backend Blogs"
+          data-tooltip-side="right"
+        >
+          <SECTION_ICONS.backendBlogs size={20} />
+        </Link>
         <button
           type="button"
           className="icon-btn rail-btn"
@@ -465,6 +478,15 @@ export default function Sidebar({
             icon={SECTION_ICONS.blog}
             active={onBlog}
             meta={<span className="nav-count">{blogTotal}</span>}
+          />
+        </div>
+        <div className="nav-leaf-row" style={{ '--depth': 0 } as CSSProperties}>
+          <TopicLink
+            to={backendBlogsUrl()}
+            label="Backend Blogs"
+            icon={SECTION_ICONS.backendBlogs}
+            active={onBackendBlogs}
+            meta={<span className="nav-count">{backendBlogsTotal}</span>}
           />
         </div>
       </nav>
