@@ -60,6 +60,8 @@ export function parseReadme(md) {
     const url = link && normalizeUrl(link[2]);
     if (!url) {
       skipped.push(line.trim());
+      // A linkless top-level bullet ends the current topic.
+      if (indentWidth(bullet[1]) === 0) current.items.push({ top: true, reset: true });
       continue;
     }
     current.items.push({ top: indentWidth(bullet[1]) === 0, title: link[1].trim(), url });
@@ -72,6 +74,10 @@ export function parseReadme(md) {
     const { items } = section;
     let topic;
     items.forEach((item, i) => {
+      if (item.reset) {
+        topic = undefined;
+        return;
+      }
       if (item.top) topic = items[i + 1] && !items[i + 1].top ? item.title : undefined;
       if (seen.has(item.url)) return;
       seen.add(item.url);

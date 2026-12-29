@@ -57,6 +57,12 @@ describe('parseReadme', () => {
   it('ignores a top-level bullet without a link and its children stay in no topic', () => {
     const r = parse('* Heading only', '    * [P](https://t.com/b)');
     expect(r.posts).toHaveLength(1);
+    expect(r.posts[0].topic).toBeUndefined();
+  });
+
+  it('does not leak the previous topic into children of a linkless top-level bullet', () => {
+    const r = parse('* [T](https://t.com/a)', '    * [P1](https://t.com/b)', '* Heading only', '    * [P2](https://t.com/c)');
+    expect(r.posts.map((p) => [p.title, p.topic])).toEqual([['T', 'T'], ['P1', 'T'], ['P2', undefined]]);
   });
 
   it('treats depth 3 as a post of the nearest topic', () => {
