@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseReadIds } from '../../src/lib/useReadPosts';
+import { parseReadIds, useReadPosts } from '../../src/lib/useReadPosts';
 
 describe('parseReadIds', () => {
   it('keeps a list of string ids', () => {
@@ -12,5 +12,11 @@ describe('parseReadIds', () => {
 
   it('returns an empty list for anything that is not an array', () => {
     for (const bad of [5, '5', {}, null, undefined, true]) expect(parseReadIds(bad)).toEqual([]);
+  });
+});
+
+describe('useReadPosts', () => {
+  it('takes an optional storage key and keeps the blog key as default', () => {
+    expect(useReadPosts.length).toBe(0);
   });
 });

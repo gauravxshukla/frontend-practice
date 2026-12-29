@@ -20,6 +20,13 @@ export function filterPosts(posts: BlogPost[], { query, company }: BlogFilter): 
   );
 }
 
+/** Case-insensitive match on title, topic or company. */
+export function filterByQuery<T extends { title: string; company: string; topic?: string }>(posts: T[], query: string): T[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return posts;
+  return posts.filter((p) => [p.title, p.topic ?? '', p.company].some((f) => f.toLowerCase().includes(q)));
+}
+
 export function companiesOf(posts: BlogPost[]): string[] {
   return [...new Set(posts.map((p) => p.company))].sort((a, b) => a.localeCompare(b));
 }

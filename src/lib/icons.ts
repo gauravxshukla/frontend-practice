@@ -3,6 +3,7 @@ import {
   BookOpen,
   Brain,
   Newspaper,
+  Server,
   Braces,
   FileCode2,
   House,
@@ -28,6 +29,7 @@ export const SECTION_ICONS = {
   quiz: Brain,
   notes: BookOpen,
   blog: Newspaper,
+  backendBlogs: Server,
 } satisfies Record<string, LucideIcon>;
 
 /** Icon for a question: its machine-coding flavour, else its track. */
