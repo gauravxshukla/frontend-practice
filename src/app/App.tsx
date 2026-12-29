@@ -16,7 +16,7 @@ import { SECTION_ICONS, TRACK_ICONS } from '../lib/icons';
 import TooltipLayer from '../components/overlay/TooltipLayer';
 import { isTyping } from '../lib/platform';
 import { recordVisit } from '../lib/recent';
-import { blogUrl, legacyRedirect, notesUrl, parseRoute, quizUrl } from '../lib/routes';
+import { backendBlogsUrl, blogUrl, legacyRedirect, notesUrl, parseRoute, quizUrl } from '../lib/routes';
 import { keysFor, type ShortcutContext } from '../lib/shortcuts';
 import { setThemeMode } from '../lib/theme';
 import { MOBILE_QUERY, useMediaQuery } from '../lib/useMediaQuery';
@@ -27,6 +27,7 @@ import './layout.css';
 
 // Sandpack is heavy; only load it when a question is opened.
 const BlogPage = lazy(() => import('../features/blog/BlogPage'));
+const BackendBlogsPage = lazy(() => import('../features/backendBlogs/BackendBlogsPage'));
 const QuestionPage = lazy(() => import('../features/workspace/QuestionPage'));
 
 /** Before you type: the three tracks, then Quiz and Notes. */
@@ -34,7 +35,7 @@ function jumpToItems(actions: PaletteAction[]): PaletteItem[] {
   const tracks = buildIndex().filter((i) => ['t:js', 't:dsa', 't:machine-coding'].includes(i.id));
   return [
     ...tracks.map((t): PaletteAction => ({ ...t, kind: 'action', icon: TRACK_ICONS[t.id.slice(2)] })),
-    ...actions.filter((a) => a.id === 'a:go-quiz' || a.id === 'a:go-notes' || a.id === 'a:go-blog'),
+    ...actions.filter((a) => a.id === 'a:go-quiz' || a.id === 'a:go-notes' || a.id === 'a:go-blog' || a.id === 'a:go-backend-blogs'),
   ];
 }
 
@@ -147,6 +148,7 @@ function Layout() {
       { id: 'a:go-quiz', kind: 'action', title: 'Quiz', subtitle: 'Flashcard decks', keywords: ['flashcards'], href: quizUrl(), icon: SECTION_ICONS.quiz },
       { id: 'a:go-notes', kind: 'action', title: 'Notes', subtitle: 'Reference material', keywords: ['reading'], href: notesUrl(), icon: SECTION_ICONS.notes },
       { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: 'Engineering posts by year', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
+      { id: 'a:go-backend-blogs', kind: 'action', title: 'Backend Blogs', subtitle: 'Scalability and architecture posts', keywords: ['system design', 'architecture', 'scalability', 'articles'], href: backendBlogsUrl(), icon: SECTION_ICONS.backendBlogs },
       {
         id: 'a:toggle-sidebar',
         kind: 'action',
@@ -239,6 +241,8 @@ const router = createBrowserRouter([
       { path: 'notes/*', element: <NotesPage /> },
       { path: 'blog/:year?', element: <BlogPage /> },
       { path: 'blog/*', element: <Navigate replace to={blogUrl()} /> },
+      { path: 'backend-blogs/:section?', element: <BackendBlogsPage /> },
+      { path: 'backend-blogs/*', element: <Navigate replace to={backendBlogsUrl()} /> },
     ],
   },
 ], { basename: import.meta.env.BASE_URL });
