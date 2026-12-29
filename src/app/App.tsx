@@ -146,7 +146,7 @@ function Layout() {
       { id: 'a:go-home', kind: 'action', title: 'Go to Home', keywords: ['dashboard', 'practice'], href: '/', icon: SECTION_ICONS.home },
       { id: 'a:go-quiz', kind: 'action', title: 'Quiz', subtitle: 'Flashcard decks', keywords: ['flashcards'], href: quizUrl(), icon: SECTION_ICONS.quiz },
       { id: 'a:go-notes', kind: 'action', title: 'Notes', subtitle: 'Reference material', keywords: ['reading'], href: notesUrl(), icon: SECTION_ICONS.notes },
-      { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: '2026 engineering posts', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
+      { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: 'Engineering posts by year', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
       {
         id: 'a:toggle-sidebar',
         kind: 'action',
@@ -237,7 +237,7 @@ const router = createBrowserRouter([
       { path: 'quiz', element: <QuizIndex /> },
       { path: 'quiz/:deck', element: <QuizDeckPage /> },
       { path: 'notes/*', element: <NotesPage /> },
-      { path: 'blog', element: <BlogPage /> },
+      { path: 'blog/:year?', element: <BlogPage /> },
     ],
   },
 ], { basename: import.meta.env.BASE_URL });

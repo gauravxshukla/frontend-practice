@@ -339,9 +339,9 @@ export default function Sidebar({
         ))}
         <Link
           to={blogUrl()}
-          className={`icon-btn rail-btn${pathname === blogUrl() ? ' active' : ''}`}
+          className={`icon-btn rail-btn${pathname.startsWith(blogUrl()) ? ' active' : ''}`}
           aria-label="Blog"
-          aria-current={pathname === blogUrl() ? 'page' : undefined}
+          aria-current={pathname.startsWith(blogUrl()) ? 'page' : undefined}
           data-tooltip="Blog"
           data-tooltip-side="right"
         >
@@ -462,7 +462,7 @@ export default function Sidebar({
             to={blogUrl()}
             label="Blog"
             icon={SECTION_ICONS.blog}
-            active={pathname === blogUrl()}
+            active={pathname.startsWith(blogUrl())}
             meta={<span className="nav-count">{blogPosts.length}</span>}
           />
         </div>

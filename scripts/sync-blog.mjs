@@ -1,11 +1,12 @@
-// Refreshes content/blog/posts.json from the frontendcs.com RSS feed (2026 posts only).
+// Refreshes content/blog/posts.json from the frontendcs.com RSS feed (all years from 2010).
 import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const FEED_URL = 'https://frontendcs.com/rss.xml';
-export const YEAR = Number(process.env.BLOG_YEAR) || 2026;
+export const FROM = Number(process.env.BLOG_FROM) || 2010;
+export const TO = Number(process.env.BLOG_TO) || new Date().getUTCFullYear();
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 
@@ -42,8 +43,8 @@ const companyOf = (description) => {
   return m ? m[1] : 'Unknown';
 };
 
-/** Turns the feed XML into the posts for `year`, newest first, de-duplicated by URL. */
-export function parseFeed(xml, year = YEAR) {
+/** Turns the feed XML into the posts dated within `from`..`to` (years), newest first, de-duplicated by URL. */
+export function parseFeed(xml, { from = FROM, to = TO } = {}) {
   const seen = new Set();
   const posts = [];
   for (const [, block] of xml.matchAll(/<item>([\s\S]*?)<\/item>/g)) {
@@ -51,7 +52,8 @@ export function parseFeed(xml, year = YEAR) {
     const title = field(block, 'title');
     const date = new Date(field(block, 'pubDate'));
     if (!title || !isHttps(url) || Number.isNaN(date.getTime())) continue;
-    if (date.getUTCFullYear() !== year || seen.has(url)) continue;
+    const year = date.getUTCFullYear();
+    if (year < from || year > to || seen.has(url)) continue;
     seen.add(url);
     posts.push({
       id: createHash('sha1').update(url).digest('hex').slice(0, 10),
@@ -68,7 +70,7 @@ async function main() {
   const res = await fetch(FEED_URL, { signal: AbortSignal.timeout(30_000) });
   if (!res.ok) throw new Error(`Feed request failed: HTTP ${res.status}`);
   const posts = parseFeed(await res.text());
-  if (!posts.length) throw new Error(`No ${YEAR} posts found; keeping the existing file.`);
+  if (!posts.length) throw new Error(`No posts found for ${FROM}-${TO}; keeping the existing file.`);
   const out = resolve(dirname(fileURLToPath(import.meta.url)), '../content/blog/posts.json');
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, `${JSON.stringify(posts, null, 2)}\n`);

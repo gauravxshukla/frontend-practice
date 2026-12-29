@@ -13,7 +13,7 @@ interviews: JS questions graded by Jest-style suites, DSA in JS / Python (Pyodid
 | `npm run verify` | Validate content, then run every test (Vitest) |
 | `npx vitest run test/lib/drafts.test.ts` | Run one test file |
 | `npm run audit:responsive` | Check the app in Chrome at phone/tablet/desktop sizes (overflow, iOS zoom, drawer, phone question views, tap targets, keyboard hints, resize handles); screenshots in `.audit/responsive/` |
-| `npm run blog:sync` | Refresh `content/blog/posts.json` (2026 posts) from the frontendcs.com RSS feed; commit the result |
+| `npm run blog:sync` | Refresh `content/blog/posts.json` (all years from 2010) from the frontendcs.com RSS feed; commit the result |
 | `npm run icons` | Regenerate the PWA PNG icons in `public/icons/` from `icon.svg` (needs Chrome) |
 
 There is no lint script.
