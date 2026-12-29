@@ -61,6 +61,8 @@ describe('routes', () => {
     expect(parseRoute('/backend-blogs')).toEqual({ kind: 'backend-blogs', section: undefined });
     expect(parseRoute('/backend-blogs/x')).toEqual({ kind: 'backend-blogs', section: 'x' });
     expect(parseRoute('/backend-blogs/x/')).toEqual({ kind: 'backend-blogs', section: 'x' });
+    expect(parseRoute('/backend-blogs/x/y')).toEqual({ kind: 'backend-blogs', section: 'x' });
+    expect(parseRoute('/backend-blogs/a.b')).toEqual({ kind: 'backend-blogs', section: undefined });
     expect(parseRoute('/backend-blogs/Bad_Section')).toEqual({ kind: 'backend-blogs', section: undefined });
   });
 

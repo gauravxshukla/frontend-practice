@@ -68,6 +68,11 @@ describe('filterByQuery', () => {
     expect(filterByQuery(items, '  ')).toHaveLength(3);
   });
 
+  it('matches by title when topic is missing and company is empty', () => {
+    const bare = { title: 'Bare title', company: '' };
+    expect(filterByQuery([bare], 'bare')).toEqual([bare]);
+  });
+
   it('copes with a missing topic and empty company', () => {
     expect(filterByQuery(items, 'undefined')).toEqual([]);
   });

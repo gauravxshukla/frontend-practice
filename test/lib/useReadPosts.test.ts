@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseReadIds, useReadPosts } from '../../src/lib/useReadPosts';
+import { BACKEND_BLOGS_READ_KEY, BLOG_READ_KEY, parseReadIds } from '../../src/lib/useReadPosts';
 
 describe('parseReadIds', () => {
   it('keeps a list of string ids', () => {
@@ -15,8 +15,9 @@ describe('parseReadIds', () => {
   });
 });
 
-describe('useReadPosts', () => {
-  it('takes an optional storage key and keeps the blog key as default', () => {
-    expect(useReadPosts.length).toBe(0);
+describe('read keys', () => {
+  it('keeps the blog key and uses a separate one for backend blogs', () => {
+    expect(BLOG_READ_KEY).toBe('fp:blog:read');
+    expect(BACKEND_BLOGS_READ_KEY).toBe('fp:backend-blogs:read');
   });
 });
