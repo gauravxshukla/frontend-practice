@@ -53,3 +53,24 @@ Files:
 - src/app/App.tsx
 Do: LLD sections 2 (sidebar, rail, palette) and 3 (Sidebar, App). Leaf `TopicLink` "Backend Blogs" with the total badge after "Blog"; rail icon linking to `backendBlogsUrl()`; active via `parseRoute(pathname).kind === 'backend-blogs'`. Lazy route `backend-blogs/:section?`, `backend-blogs/*` redirect, palette action `a:go-backend-blogs` and `jumpToItems`. Do not touch `SidebarPeek.tsx`.
 Check: `npm run build && npx vitest run test/lib/routes.test.ts`
+
+## T005 Keep parentheses in post URLs
+Agent: claude
+Files:
+- scripts/sync-backend-blogs.mjs
+- test/scripts/syncBackendBlogs.test.js
+- test/scripts/fixtures/awesome-scalability.md
+- content/backend-blogs/posts.json
+- content/backend-blogs/summary.json
+Do: Fix `LINK` so a URL with one level of balanced parentheses is kept whole (e.g. `.../dn271399(v=pandp.10)` and `..._(Range-based)`). Add a failing test first, plus fixture lines. Regenerate posts.json and summary.json from the fixture only (no network; the golden test must still equal posts.json). No post URL may end with an unbalanced `(`.
+Check: `npx vitest run test/scripts/syncBackendBlogs.test.js test/content/backendBlogs.test.js`
+
+## T006 Scroll to top on category change
+Agent: claude
+Files:
+- src/features/backendBlogs/BackendBlogsPage.tsx
+Do: In `changeSection`, reset scroll to the top of the page scroll container (find how BlogPage or the app shell scrolls) so a shorter list is not shown scrolled past its end. Focus must stay on the select.
+Check: `npm run build`
+
+- [ ] T005 Keep parentheses in post URLs
+- [ ] T006 [P] Scroll to top on category change
