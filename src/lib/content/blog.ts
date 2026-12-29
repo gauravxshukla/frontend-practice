@@ -1,3 +1,4 @@
+import { yearsOf } from '../blogYears';
 import posts from '../../../content/blog/posts.json';
 
 export interface BlogPost {
@@ -9,5 +10,8 @@ export interface BlogPost {
   published: string;
 }
 
-/** 2026 posts from frontendcs.com, newest first (refresh with `npm run blog:sync`). */
+/** All posts from frontendcs.com (2010 onwards), newest first (refresh with `npm run blog:sync`). */
 export const blogPosts: BlogPost[] = posts;
+
+/** Years that have posts, newest first. */
+export const blogYears = yearsOf(blogPosts);

@@ -5,7 +5,6 @@ import CatalogPage from '../features/catalog/CatalogPage';
 import QuizIndex from '../features/quiz/QuizIndex';
 import QuizDeckPage from '../features/quiz/QuizDeckPage';
 import NotesPage from '../features/notes/NotesPage';
-import BlogPage from '../features/blog/BlogPage';
 import TopicPage from '../features/topic/TopicPage';
 import CommandPalette from '../features/palette/CommandPalette';
 import KeyboardShortcuts from '../features/shortcuts/KeyboardShortcuts';
@@ -27,6 +26,7 @@ import Sidebar from './Sidebar';
 import './layout.css';
 
 // Sandpack is heavy; only load it when a question is opened.
+const BlogPage = lazy(() => import('../features/blog/BlogPage'));
 const QuestionPage = lazy(() => import('../features/workspace/QuestionPage'));
 
 /** Before you type: the three tracks, then Quiz and Notes. */
@@ -146,7 +146,7 @@ function Layout() {
       { id: 'a:go-home', kind: 'action', title: 'Go to Home', keywords: ['dashboard', 'practice'], href: '/', icon: SECTION_ICONS.home },
       { id: 'a:go-quiz', kind: 'action', title: 'Quiz', subtitle: 'Flashcard decks', keywords: ['flashcards'], href: quizUrl(), icon: SECTION_ICONS.quiz },
       { id: 'a:go-notes', kind: 'action', title: 'Notes', subtitle: 'Reference material', keywords: ['reading'], href: notesUrl(), icon: SECTION_ICONS.notes },
-      { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: '2026 engineering posts', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
+      { id: 'a:go-blog', kind: 'action', title: 'Blog', subtitle: 'Engineering posts by year', keywords: ['articles', 'reading'], href: blogUrl(), icon: SECTION_ICONS.blog },
       {
         id: 'a:toggle-sidebar',
         kind: 'action',
@@ -237,7 +237,8 @@ const router = createBrowserRouter([
       { path: 'quiz', element: <QuizIndex /> },
       { path: 'quiz/:deck', element: <QuizDeckPage /> },
       { path: 'notes/*', element: <NotesPage /> },
-      { path: 'blog', element: <BlogPage /> },
+      { path: 'blog/:year?', element: <BlogPage /> },
+      { path: 'blog/*', element: <Navigate replace to={blogUrl()} /> },
     ],
   },
 ], { basename: import.meta.env.BASE_URL });
