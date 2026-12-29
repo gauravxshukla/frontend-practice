@@ -1,8 +1,10 @@
 import { ExternalLink } from 'lucide-react';
 import type { BlogPost } from '../../lib/content/blog';
 
+type RowPost = Pick<BlogPost, 'id' | 'title' | 'url'> & { company: string };
+
 interface BlogRowProps {
-  post: BlogPost;
+  post: RowPost;
   read: boolean;
   onOpen: (id: string) => void;
 }
@@ -21,7 +23,7 @@ export default function BlogRow({ post, read, onOpen }: BlogRowProps) {
         {!read && <span className="sr-only">Unread: </span>}
         {post.title}
       </span>
-      <span className="tag">{post.company}</span>
+      {post.company && <span className="tag">{post.company}</span>}
       <ExternalLink size={14} className="muted" aria-label="Opens in a new tab" role="img" />
     </a>
   );
