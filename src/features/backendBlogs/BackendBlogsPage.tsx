@@ -39,6 +39,8 @@ function SectionPosts({ section }: { section: string }) {
   const changeSection = (next: string) => {
     setQuery('');
     navigate(backendBlogsUrl(next), { replace: true });
+    // The window is the scroll container; a shorter list must not stay scrolled past its end.
+    window.scrollTo(0, 0);
   };
 
   return (
