@@ -72,5 +72,5 @@ Files:
 Do: In `changeSection`, reset scroll to the top of the page scroll container (find how BlogPage or the app shell scrolls) so a shorter list is not shown scrolled past its end. Focus must stay on the select.
 Check: `npm run build`
 
-- [ ] T005 Keep parentheses in post URLs
-- [ ] T006 [P] Scroll to top on category change
+- [x] T005 Keep parentheses in post URLs
+- [x] T006 [P] Scroll to top on category change
