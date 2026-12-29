@@ -61,5 +61,7 @@ describe('routes', () => {
     expect(blogUrl(2024)).toBe('/blog/2024');
     expect(parseRoute('/blog/2024')).toEqual({ kind: 'blog', year: 2024 });
     expect(parseRoute('/blog/abc')).toEqual({ kind: 'blog', year: undefined });
+    expect(parseRoute('/blog/2024/')).toEqual({ kind: 'blog', year: 2024 });
+    expect(parseRoute('/blog/20245')).toEqual({ kind: 'blog', year: undefined });
   });
 });

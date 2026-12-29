@@ -14,7 +14,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import { questionsIn, questionTree, type QuestionGroup } from '../lib/content/catalog';
-import { blogPosts } from '../lib/content/blog';
+import { blogTotal } from '../lib/content/blogSummary';
 import { noteSections, notes } from '../lib/content/notes';
 import { quizDecks } from '../lib/content/quiz';
 import { SECTION_ICONS, TRACK_ICONS } from '../lib/icons';
@@ -169,6 +169,7 @@ export default function Sidebar({
   const progress = useProgress();
   const [openIds, setOpenIds] = usePersistentState<string[]>('fp:sidebar:open', ['questions']);
   const location = locate(pathname);
+  const onBlog = parseRoute(pathname).kind === 'blog';
 
   // Collapsed rail: hovering a section peeks at it; clicking (or the keyboard) pins it open.
   const hover = useHoverIntent<SectionId>();
@@ -339,9 +340,9 @@ export default function Sidebar({
         ))}
         <Link
           to={blogUrl()}
-          className={`icon-btn rail-btn${pathname.startsWith(blogUrl()) ? ' active' : ''}`}
+          className={`icon-btn rail-btn${onBlog ? ' active' : ''}`}
           aria-label="Blog"
-          aria-current={pathname.startsWith(blogUrl()) ? 'page' : undefined}
+          aria-current={onBlog ? 'page' : undefined}
           data-tooltip="Blog"
           data-tooltip-side="right"
         >
@@ -462,8 +463,8 @@ export default function Sidebar({
             to={blogUrl()}
             label="Blog"
             icon={SECTION_ICONS.blog}
-            active={pathname.startsWith(blogUrl())}
-            meta={<span className="nav-count">{blogPosts.length}</span>}
+            active={onBlog}
+            meta={<span className="nav-count">{blogTotal}</span>}
           />
         </div>
       </nav>

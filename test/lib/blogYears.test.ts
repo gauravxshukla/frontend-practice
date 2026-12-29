@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { defaultYear, postsOfYear, yearsOf } from '../../src/lib/blogYears';
+import { defaultYear, postsOfYear, resolveBlogYear, yearsOf } from '../../src/lib/blogYears';
 import type { BlogPost } from '../../src/lib/content/blog';
 
 const post = (id: string, published: string): BlogPost => ({ id, title: id, url: `https://a.dev/${id}`, company: 'Acme', published });
@@ -23,5 +23,19 @@ describe('blogYears', () => {
     expect(defaultYear(years, new Date('2026-06-01'))).toBe(2026);
     expect(defaultYear(years, new Date('2027-01-01T12:00:00'))).toBe(2026);
     expect(defaultYear([], new Date())).toBeUndefined();
+  });
+
+  it('uses the UTC year at the New Year boundary', () => {
+    const years = yearsOf([post('x', '2026-01-02'), post('y', '2025-12-30')]);
+    expect(defaultYear(years, new Date('2025-12-31T23:30:00Z'))).toBe(2025);
+    expect(defaultYear(years, new Date('2026-01-01T00:30:00Z'))).toBe(2026);
+  });
+
+  it('resolves only known canonical 4-digit years', () => {
+    const years = yearsOf(posts);
+    expect(resolveBlogYear('2024', years)).toBe(2024);
+    for (const bad of [undefined, '', '1999', '2999', '2024.0', '0x7e8', '02024', ' 2024', 'abc']) {
+      expect(resolveBlogYear(bad, years)).toBeUndefined();
+    }
   });
 });

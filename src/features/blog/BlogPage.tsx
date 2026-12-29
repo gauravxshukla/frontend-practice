@@ -1,23 +1,22 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router';
 import { Search } from 'lucide-react';
 import { Select } from '../../components/Select';
 import { blogPosts, blogYears } from '../../lib/content/blog';
-import { defaultYear, postsOfYear } from '../../lib/blogYears';
+import { defaultYear, postsOfYear, resolveBlogYear } from '../../lib/blogYears';
 import { blogUrl } from '../../lib/routes';
 import { companiesOf, filterPosts, groupByMonth } from '../../lib/blogFilter';
 import { useReadPosts } from '../../lib/useReadPosts';
 import BlogRow from './BlogRow';
 
-const fallbackYear = defaultYear(blogYears);
-
-/** Routes /blog and /blog/<year>; unknown years redirect to the default year. */
+/** Routes /blog/<year>; /blog and unknown years redirect to the default year. */
 export default function BlogPage() {
   const { year: param } = useParams();
-  if (fallbackYear === undefined) return <p className="muted page">No posts yet.</p>;
-  const year = param === undefined ? fallbackYear : Number(param);
-  if (!blogYears.some((y) => y.year === year)) return <Navigate replace to={blogUrl(fallbackYear)} />;
-  return <YearPosts key={year} year={year} />;
+  const fallbackYear = defaultYear(blogYears);
+  if (fallbackYear === undefined) return <p className="muted page" role="status">No posts yet.</p>;
+  const year = resolveBlogYear(param, blogYears);
+  if (year === undefined) return <Navigate replace to={blogUrl(fallbackYear)} />;
+  return <YearPosts year={year} />;
 }
 
 function YearPosts({ year }: { year: number }) {
@@ -25,7 +24,16 @@ function YearPosts({ year }: { year: number }) {
   const posts = useMemo(() => postsOfYear(blogPosts, year), [year]);
   const companies = useMemo(() => companiesOf(posts), [posts]);
   const [query, setQuery] = useState('');
-  const [company, setCompany] = useState('all');
+  const [pickedCompany, setCompany] = useState('all');
+  // A company chosen in another year may not exist in this one.
+  const company = companies.includes(pickedCompany) ? pickedCompany : 'all';
+  useEffect(() => {
+    const previous = document.title;
+    document.title = `Blog ${year}`;
+    return () => {
+      document.title = previous;
+    };
+  }, [year]);
   const { read, markRead } = useReadPosts();
   const filtered = useMemo(() => filterPosts(posts, { query, company }), [posts, query, company]);
   const groups = useMemo(() => groupByMonth(filtered), [filtered]);
@@ -47,7 +55,7 @@ function YearPosts({ year }: { year: number }) {
             aria-label="Filter posts"
           />
         </label>
-        <Select value={year} onChange={(e) => navigate(blogUrl(Number(e.target.value)))} aria-label="Year">
+        <Select value={year} onChange={(e) => navigate(blogUrl(Number(e.target.value)), { replace: true })} aria-label="Year">
           {blogYears.map((y) => (
             <option key={y.year} value={y.year}>
               {y.year} ({y.count})

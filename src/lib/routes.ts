@@ -35,7 +35,7 @@ export function groupUrl(groupId: string): string {
 
 export const quizUrl = (deck?: string) => (deck ? `/quiz/${deck}` : '/quiz');
 export const notesUrl = (slug?: string) => (slug ? `/notes/${slug}` : '/notes');
-export const blogUrl = (year?: number) => (year ? `/blog/${year}` : '/blog');
+export const blogUrl = (year?: number) => (year !== undefined ? `/blog/${year}` : '/blog');
 
 export type Route =
   | { kind: 'home' }

@@ -1,12 +1,26 @@
 // Refreshes content/blog/posts.json from the frontendcs.com RSS feed (all years from 2010).
 import { createHash } from 'node:crypto';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const FEED_URL = 'https://frontendcs.com/rss.xml';
-export const FROM = Number(process.env.BLOG_FROM) || 2010;
-export const TO = Number(process.env.BLOG_TO) || new Date().getUTCFullYear();
+/** Reads a year from an env value; unset means the default, anything else must be a 4-digit year. */
+export function yearFromEnv(value, fallback) {
+  if (value === undefined || value === '') return fallback;
+  if (!/^\d{4}$/.test(value)) throw new Error(`Invalid year "${value}"; expected 4 digits.`);
+  return Number(value);
+}
+
+export const FROM = yearFromEnv(process.env.BLOG_FROM, 2010);
+export const TO = yearFromEnv(process.env.BLOG_TO, new Date().getUTCFullYear());
+
+/** Refuses to replace the archive with a feed that lost more than 10% of it. */
+export function assertNotShrunk(next, previous) {
+  if (previous > 0 && next < previous * 0.9) {
+    throw new Error(`Feed has ${next} posts but the file has ${previous}; keeping the existing file.`);
+  }
+}
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
 
@@ -71,10 +85,14 @@ async function main() {
   if (!res.ok) throw new Error(`Feed request failed: HTTP ${res.status}`);
   const posts = parseFeed(await res.text());
   if (!posts.length) throw new Error(`No posts found for ${FROM}-${TO}; keeping the existing file.`);
-  const out = resolve(dirname(fileURLToPath(import.meta.url)), '../content/blog/posts.json');
-  mkdirSync(dirname(out), { recursive: true });
+  if (FROM > TO) throw new Error(`BLOG_FROM ${FROM} is after BLOG_TO ${TO}.`);
+  const dir = resolve(dirname(fileURLToPath(import.meta.url)), '../content/blog');
+  const out = resolve(dir, 'posts.json');
+  assertNotShrunk(posts.length, existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')).length : 0);
+  mkdirSync(dir, { recursive: true });
   writeFileSync(out, `${JSON.stringify(posts, null, 2)}\n`);
-  console.log(`Wrote ${posts.length} posts to content/blog/posts.json`);
+  writeFileSync(resolve(dir, 'summary.json'), `${JSON.stringify({ total: posts.length }, null, 2)}\n`);
+  console.log(`Wrote ${posts.length} posts (${FROM}-${TO}) to content/blog/posts.json`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

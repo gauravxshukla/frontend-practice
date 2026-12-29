@@ -1,9 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import posts from '../../content/blog/posts.json';
+import summary from '../../content/blog/summary.json';
 
 describe('content/blog/posts.json', () => {
   it('has posts', () => {
     expect(posts.length).toBeGreaterThan(0);
+  });
+
+  it('keeps the summary total in step with the posts', () => {
+    expect(summary.total).toBe(posts.length);
   });
 
   it('has unique ids and urls', () => {
@@ -17,7 +22,7 @@ describe('content/blog/posts.json', () => {
       expect(p.published).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       const year = Number(p.published.slice(0, 4));
       expect(year).toBeGreaterThanOrEqual(2010);
-      expect(year).toBeLessThanOrEqual(new Date().getFullYear());
+      expect(year).toBeLessThanOrEqual(new Date().getUTCFullYear());
       expect(p.title.length).toBeGreaterThan(0);
       expect(p.company.length).toBeGreaterThan(0);
     }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseFeed } from '../../scripts/sync-blog.mjs';
+import { assertNotShrunk, parseFeed, yearFromEnv } from '../../scripts/sync-blog.mjs';
 
 const item = (title, link, date, company = 'Acme') =>
   `<item><title>${title}</title><link>${link}</link><description>Case study by ${company}</description><pubDate>${date}</pubDate></item>`;
@@ -87,5 +87,21 @@ describe('parseFeed', () => {
   it('uses the UTC year at the boundary', () => {
     const posts = parseFeed(feed(item('Edge', 'https://a.dev/y', '2026-12-31T23:30:00-05:00')), Y2026);
     expect(posts).toEqual([]);
+  });
+});
+
+describe('sync guards', () => {
+  it('parses years from the environment strictly', () => {
+    expect(yearFromEnv(undefined, 2010)).toBe(2010);
+    expect(yearFromEnv('', 2010)).toBe(2010);
+    expect(yearFromEnv('2015', 2010)).toBe(2015);
+    expect(() => yearFromEnv('abc', 2010)).toThrow();
+    expect(() => yearFromEnv('15', 2010)).toThrow();
+  });
+
+  it('refuses to shrink the archive by more than 10%', () => {
+    expect(() => assertNotShrunk(1100, 1169)).not.toThrow();
+    expect(() => assertNotShrunk(500, 1169)).toThrow(/keeping the existing file/);
+    expect(() => assertNotShrunk(10, 0)).not.toThrow();
   });
 });
