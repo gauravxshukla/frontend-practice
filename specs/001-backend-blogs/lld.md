@@ -2,7 +2,7 @@
 
 ## 1. Summary
 - Goal: one "Backend Blogs" link in the left sidebar opening a page of the links from https://github.com/binhnguyennus/awesome-scalability, with a category selector on the page. Links open in a new tab (same pattern as the Blog page).
-- Source facts (README, 976 lines, MIT licensed): 11 `##` categories, about 750 links (59 are `http`, 28 YouTube talks), nesting up to 3 levels, a few space-indented lines. Per category, top-level bullets are either topics with nested posts (Scalability: 16 topics, 232 posts) or plain posts (Principle, Talk). Most titles read "X at Company"; 41 do not.
+- Source facts (README, 976 lines, MIT licensed): 10 categories with links, 916 posts after de-duplicating (57 are `http`), nesting up to 3 levels, a few space-indented lines. Per category, top-level bullets are either topics with nested posts (Scalability: 16 topics, 416 posts) or plain posts (Principle, Talk). Most titles read "X at Company"; 41 do not.
 - No dates in the README, so no year grouping; posts group by topic.
 - In scope: pinned-ref sync script to committed JSON, sidebar link + rail icon, `/backend-blogs/<section>` page with category select and search, palette entry, tests.
 - Out of scope: iframes, a backend, scheduled sync, link-rot checking, merging into the dated Blog tab.

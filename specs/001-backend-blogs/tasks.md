@@ -1,6 +1,6 @@
 # Tasks: Backend Blogs
 
-- [ ] T001 Sync script, frozen fixture, generated data and their tests
+- [x] T001 Sync script, frozen fixture, generated data and their tests
 - [ ] T002 Data modules, helpers, routes, filter and read-key parameter (after T001)
 - [ ] T003 BlogRow tweak and the Backend Blogs page (after T002)
 - [ ] T004 Sidebar, rail icon, App route and palette wiring (after T003)
