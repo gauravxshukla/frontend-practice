@@ -7,6 +7,30 @@ const fixture = readFileSync(new URL('./fixtures/awesome-scalability.md', import
 const md = (...lines) => lines.join('\n');
 const parse = (...lines) => parseReadme(md('## Sec', ...lines));
 
+describe('parentheses in URLs', () => {
+  it('keeps one level of balanced parentheses', () => {
+    const { posts } = parse(
+      '* [Data Access](https://docs.example.com/dn271399(v=pandp.10))',
+      '* [Shard](https://wiki.example.com/Shard_(Range-based))',
+      '* [Plain](https://example.com/plain) trailing (text)',
+    );
+    expect(posts.map((p) => p.url)).toEqual([
+      'https://docs.example.com/dn271399(v=pandp.10)',
+      'https://wiki.example.com/Shard_(Range-based)',
+      'https://example.com/plain',
+    ]);
+  });
+
+  it('keeps the fixture URLs whole and none ends in an unbalanced paren', () => {
+    const { posts } = parseReadme(fixture);
+    expect(posts.some((p) => p.url.endsWith('dn271399(v=pandp.10)'))).toBe(true);
+    expect(posts.some((p) => p.url.endsWith('_(Range-based)'))).toBe(true);
+    for (const p of posts) {
+      expect(p.url.split('(').length).toBe(p.url.split(')').length);
+    }
+  });
+});
+
 describe('golden README', () => {
   const { posts, sections, skipped } = parseReadme(fixture);
 

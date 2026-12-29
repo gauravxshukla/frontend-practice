@@ -10,7 +10,7 @@ export const REF = process.env.BACKEND_BLOGS_REF || README_REF;
 
 const SKIPPED_SECTIONS = new Set(['content', 'a-piece-of-cake']);
 const BULLET = /^([ \t]*)[*-][ \t]+(.*)$/;
-const LINK = /\[(.+?)\]\(([^)\s]*)\)/;
+const LINK = /\[(.+?)\]\(((?:[^()\s]|\([^()\s]*\))*)\)/;
 
 export const slugify = (label) =>
   label
